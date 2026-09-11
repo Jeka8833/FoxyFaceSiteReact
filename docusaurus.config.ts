@@ -30,7 +30,7 @@ const config: Config = {
     onDuplicateRoutes: 'throw',
 
     markdown: {
-        hooks:{
+        hooks: {
             onBrokenMarkdownLinks: 'throw',
             onBrokenMarkdownImages: 'throw',
         }
@@ -125,8 +125,7 @@ const config: Config = {
                 },
             ],
             copyright: `Created by: <a aria-label="Jeka8833's GitHub profile page" class="link-secondary fs-4" 
-href="https://github.com/Jeka8833" rel="noopener noreferrer nofollow" target="_blank">Jeka8833</a>, 
-${new Date().getFullYear()} year`,
+href="https://github.com/Jeka8833" rel="noopener noreferrer nofollow" target="_blank">Jeka8833</a>, 2025-${new Date().getFullYear()} year`,
         },
         prism: {
             theme: prismThemes.github,
