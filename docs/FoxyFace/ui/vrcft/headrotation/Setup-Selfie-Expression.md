@@ -58,11 +58,7 @@ can set the same physical camera for both FoxyFace and Selfie Expression without
 
 > To do this, check if the image from OBS matches
 > the [Camera Preview](/FoxyFace/ui/camera/Camera-Settings.md#open-camera-preview-when-you-set-up-the-camera) in
-> FoxyFace; if not, increase
-> the [Camera ID](/FoxyFace/ui/camera/Camera-Settings.md#camera-id) by one and click the "Apply and Save" button. Repeat
-> this procedure until
-> the image from OBS matches the Camera Preview in FoxyFace. The camera count in Camera ID starts from
-> 0.<br />![FoxyFaceCameraID](/images/FoxyFace/vrcft/FoxyFaceCameraID.png)<br /><br />
+> FoxyFace; if not, select "\[DSHOW\] OBS Virtual Camera" in the [Camera Selection](/FoxyFace/ui/camera/Camera-Settings.md#camera-selection) and click the "Apply and Save" button.
 
 13. Next, customize the parameters you want to track by disabling the unnecessary ones in the avatar, FoxyFace, or
     Selfie Expression settings.
