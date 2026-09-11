@@ -50,7 +50,7 @@ more.
 :::
 
 To select a camera, click on the area highlighted in red in the
-photo:<br />![CameraSelection](/images/FoxyFace/camera/settings/CameraSelection.png)<br /><br />
+picture:<br />![CameraSelection](/images/FoxyFace/camera/settings/CameraSelection.png)<br /><br />
 
 In the list that opens, find the camera you want. And don't forget to click the “Apply and Save” button.
 
