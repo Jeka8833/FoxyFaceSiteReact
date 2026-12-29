@@ -8,6 +8,12 @@ Some parts of the face can look bad on your avatar: the author made a mistake, o
 
 Your choice is saved **for this avatar only**.
 
+:::warning[Do not skip this step]
+
+This is one of the most important steps if you want a perfect result. **Every avatar has something that you have to turn off**. Do the check for every avatar that you wear.
+
+:::
+
 ## How to check
 
 1. Put on the avatar in the game. Open [Output](/FoxyFace/ui/output/Output.md) and press **Check Avatar**. For other apps the button is called **Check**.

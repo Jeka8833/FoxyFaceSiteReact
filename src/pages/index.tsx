@@ -399,7 +399,7 @@ export default function Home(): ReactNode {
 
             <Container as="footer" fluid="xxl" className="flex-grow-0 flex-shrink-1 border-top">
                 <div className="py-1 m-1 d-flex align-items-center flex-column flex-sm-row justify-content-between">
-                    <p className="m-0">Created by: Jeka8833, 2025 - 2026 year</p>
+                    <p className="m-0">Created by: Jeka8833, 2025 - 2027 year</p>
                     <a aria-label="Jeka8833's GitHub profile page" className="link-secondary fs-4"
                        href="https://github.com/Jeka8833" rel="noopener noreferrer nofollow" target="_blank">
                         <i className="bi bi-github"></i>

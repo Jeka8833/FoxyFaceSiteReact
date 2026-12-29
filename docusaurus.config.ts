@@ -112,7 +112,7 @@ const config: Config = {
                     title: 'Additional Docs',
                     items: [
                         {
-                            label: 'Documentation on GitHub',
+                            label: 'Outdated documentation for v1 on GitHub',
                             href: 'https://github.com/Jeka8833/FoxyFace/wiki',
                         },
                     ],
@@ -137,11 +137,23 @@ const config: Config = {
                             label: 'Website GitHub',
                             href: 'https://github.com/Jeka8833/FoxyFaceSiteReact',
                         },
+                        {
+                            label: 'BlendshapeRouter GitHub',
+                            href: 'https://github.com/Jeka8833/BlendshapeRouter',
+                        },
+                        {
+                            label: 'BlendshapeRouter Docs GitHub',
+                            href: 'https://github.com/Jeka8833/BlendshapeRouterDoc',
+                        },
+                        {
+                            label: 'Unified Expressions Example GitHub',
+                            href: 'https://github.com/Jeka8833/UnifiedExpressionsExample',
+                        },
                     ],
                 },
             ],
             copyright: `Created by: <a aria-label="Jeka8833's GitHub profile page" class="link-secondary fs-4" 
-href="https://github.com/Jeka8833" rel="noopener noreferrer nofollow" target="_blank">Jeka8833</a>, 2025-${new Date().getFullYear()} year`,
+href="https://github.com/Jeka8833" rel="noopener noreferrer nofollow" target="_blank">Jeka8833</a>, 2025-${Math.max(2027, new Date().getFullYear())} year`,
         },
         prism: {
             theme: prismThemes.github,

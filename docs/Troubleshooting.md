@@ -22,7 +22,7 @@ Go through these steps from the top. Look at the main window:
 | What you see                                    | What to do                                                                                                                                       |
 |-------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | The face shakes or jumps between two faces      | Two apps move the avatar, see [Who moves your avatar?](/FoxyFace/ui/output/Who-Moves-Your-Avatar.md)                                             |
-| The face trembles a little all the time         | Set [Global Smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#global-smoothing) to Light                                                   |
+| The face trembles a little all the time         | [Global Smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#global-smoothing) must be Light. If it is, try Strong                            |
 | The mouth never closes, the eyes are half open  | [Calibrate the neutral pose](/FoxyFace/ui/calibration/Auto-Calibration.md#calibrate-neutral-pose)                                                |
 | The movements are too weak                      | [Calibrate the max pose](/FoxyFace/ui/calibration/Auto-Calibration.md#calibrate-max-pose)                                                        |
 | The wrong eye closes                            | Turn on or off [Horizontal Flip](/FoxyFace/ui/camera/Camera-Settings.md#vertical-flip-horizontal-flip-and-rotate-90-degree)                      |

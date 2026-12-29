@@ -72,7 +72,7 @@ Do these things in this order, the most important ones are first:
 1. [Update the neural network Babble](/FoxyFace/ui/babble/Update-Babble-Model.md). It tracks the cheeks and the tongue. While it is old, the button has the sign ⚠️.
 2. [Set up the rotation of the head](/FoxyFace/ui/vrcft/headrotation/Head-Rotation.md).
 3. [Do the auto calibration](/FoxyFace/ui/calibration/Auto-Calibration.md). FoxyFace learns how your calm face looks.
-4. [Check your avatar](/FoxyFace/ui/output/Check-Avatar.md) and turn off the parts of the face that look bad.
+4. [Check your avatar](/FoxyFace/ui/output/Check-Avatar.md) and turn off the parts of the face that look bad. **Do not skip it**: every avatar has something to turn off.
 5. [Improve the light and the position of the camera](/FoxyFace/ui/camera/Camera-Settings.md#improving-the-quality-of-facial-tracking).
 
 ## Not only VRChat

@@ -12,9 +12,9 @@ The camera is not perfect, and the numbers tremble even if you sit still. A **fi
 
 ![The list Global Smoothing](/images/v2/calibration/GlobalSmoothing@2x.png)
 
-- **Off**: no delay. The default.
-- **Light**: removes small trembling, you will hardly notice the delay. Try it first.
-- **Strong**: a very calm face, but small movements get lost.
+- **Off**: no delay, but the face can tremble.
+- **Light**: removes small trembling, you will hardly notice the delay. The default.
+- **Strong**: a very calm face, but small movements get lost. Try it if the face still trembles.
 
 You need the rest of this page only if one part of the face still behaves badly.
 
