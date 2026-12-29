@@ -27,9 +27,9 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 import NavbarColorModeToggle from "@theme/Navbar/ColorModeToggle";
 import {registerListener} from "../util/DocusaurusBootstrapThemeSync";
 
-const FOXYFACE_WINDOWS_LINK = "/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-Windows";
-const FOXYFACE_MAC_LINK = "/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-macOS";
-const FOXYFACE_LINUX_LINK = "/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-Linux";
+const FOXYFACE_WINDOWS_LINK = "/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-Windows/";
+const FOXYFACE_MAC_LINK = "/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-macOS/";
+const FOXYFACE_LINUX_LINK = "/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-Linux/";
 
 export default function Home(): ReactNode {
     const {siteConfig} = useDocusaurusContext();
@@ -78,7 +78,7 @@ export default function Home(): ReactNode {
                         },
                         "url": "https://foxyface.jeka8833.pp.ua/",
                         "image": "https://foxyface.jeka8833.pp.ua/images/favicon-144x144.png",
-                        "downloadUrl": "https://foxyface.jeka8833.pp.ua/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace",
+                        "downloadUrl": "https://foxyface.jeka8833.pp.ua/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace/",
                         "screenshot": "https://foxyface.jeka8833.pp.ua/images/MainPage/background.jpg",
                         "publisher": {
                             "@type": "Person",
@@ -213,7 +213,7 @@ export default function Home(): ReactNode {
                                 </Card.Body>
                                 <Card.Footer>
                                     <Button as="a"
-                                            href="/docs/FoxyFace/ui/babble/Update-Babble-Model"
+                                            href="/docs/FoxyFace/ui/babble/Update-Babble-Model/"
                                             target="_blank">See guide</Button>
                                 </Card.Footer>
                             </Card>
@@ -240,7 +240,7 @@ export default function Home(): ReactNode {
                                 </Card.Body>
                                 <Card.Footer>
                                     <Button as="a"
-                                            href="/docs/FoxyFace/connection/Using-another-device-as-a-camera"
+                                            href="/docs/FoxyFace/connection/Using-another-device-as-a-camera/"
                                             target="_blank">See guide</Button>
                                 </Card.Footer>
                             </Card>
@@ -259,7 +259,7 @@ export default function Home(): ReactNode {
                                 </Card.Body>
                                 <Card.Footer>
                                     <Button as="a"
-                                            href="/docs/FoxyFace/ui/vrcft/headrotation/Head-Rotation" target="_blank">See
+                                            href="/docs/FoxyFace/ui/vrcft/headrotation/Head-Rotation/" target="_blank">See
                                         guide</Button>
                                 </Card.Footer>
                             </Card>
@@ -277,7 +277,7 @@ export default function Home(): ReactNode {
                                 </Card.Body>
                                 <Card.Footer>
                                     <Button as="a"
-                                            href="/docs/FoxyFace/ui/calibration/Auto-Calibration"
+                                            href="/docs/FoxyFace/ui/calibration/Auto-Calibration/"
                                             target="_blank">See guide</Button>
                                 </Card.Footer>
                             </Card>
@@ -315,11 +315,11 @@ export default function Home(): ReactNode {
                                 The parameters of the tongue, cheeks or jaw may not track well. The solution to this
                                 may be:
                                 <ol>
-                                    <li><a href="/docs/FoxyFace/ui/babble/Update-Babble-Model">Update the neural network
+                                    <li><a href="/docs/FoxyFace/ui/babble/Update-Babble-Model/">Update the neural network
                                         from Project Babble.</a></li>
-                                    <li><a href="/docs/FoxyFace/ui/calibration/Auto-Calibration">Perform Auto
+                                    <li><a href="/docs/FoxyFace/ui/calibration/Auto-Calibration/">Perform Auto
                                         Calibration.</a></li>
-                                    <li><a href="/docs/FoxyFace/ui/camera/Camera-Settings">Adjust camera settings and
+                                    <li><a href="/docs/FoxyFace/ui/camera/Camera-Settings/">Adjust camera settings and
                                         tweak the environment (lighting, background, position, etc.).</a></li>
                                 </ol>
                                 <p>The main reason is the imperfection of neural networks. If you know other neural
@@ -341,8 +341,8 @@ export default function Home(): ReactNode {
                             </Accordion.Header>
                             <Accordion.Body>
                                 No. Since version 2 FoxyFace moves the avatar in VRChat by itself. See <a
-                                href="/docs/Whats-New">what else is new</a> and <a
-                                href="/docs/Programs/VRCFaceTracking">when VRCFaceTracking is still useful</a>.
+                                href="/docs/Whats-New/">what else is new</a> and <a
+                                href="/docs/Programs/VRCFaceTracking/">when VRCFaceTracking is still useful</a>.
                             </Accordion.Body>
                         </Accordion.Item>
                     </Accordion>
