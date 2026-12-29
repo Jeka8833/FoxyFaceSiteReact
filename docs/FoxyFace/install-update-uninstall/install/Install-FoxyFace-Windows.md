@@ -8,19 +8,22 @@ To install the FoxyFace program, follow these steps in order:
 1. Download "FoxyFace.zip" archive from [here](https://github.com/Jeka8833/FoxyFace/releases/latest).<br />![DownloadFoxyFace](/images/FoxyFace/install-update-uninstall/install/DownloadFoxyFace.png)<br /><br />
 2. [Unzip](https://www.youtube.com/watch?v=r9hpiyzOOTY) the archive downloaded in *step 1* into any folder from which you feel comfortable running the program. The final result should look like this:<br />![UnzipedFoxyFaceResult](/images/FoxyFace/install-update-uninstall/install/UnzipedFoxyFaceResult.png)<br /><br />
 3. Run the FoxyFace program.<br />![RunFoxyFace](/images/FoxyFace/install-update-uninstall/install/RunFoxyFace.png)<br /><br />
-4. After waiting for a while you will see the following window, this means that you have successfully installed the program and run it:<br />![FoxyFaceMainScreen](/images/FoxyFace/install-update-uninstall/install/FoxyFaceMainScreen.png)<br /><br />
+4. The first start can take a minute. This window means that everything is installed:
 
-<br/>
+   ![The main window of FoxyFace](/images/v2/main/MainWindow@2x.png)
 
-:::info
+## What is next?
 
-If the installation was successful, don't forget to follow these steps:
-1. Install VRCFaceTracking from [Steam Store](https://store.steampowered.com/app/3329480/VRCFaceTracking/) or a [compiled version](https://download.foxyface.jeka8833.pp.ua/VRCFaceTracking.zip) from the FoxyFace developer.
-2. Install the Interface Module: Follow the guide for the [FoxyFaceVRCFTInterface](/FoxyFaceVRCFTInterface/install-update-uninstall/install/Install-Module.md).
+1. [Choose the camera and turn on OSC in VRChat](/FirstSetup/FirstSetup.md#step-2-choose-the-camera).
+2. [Update the neural network Babble](/FoxyFace/ui/babble/Update-Babble-Model.md).
+
+You do not need VRCFaceTracking, see [What's New in v2](/Whats-New.md#do-i-still-need-vrcfacetracking).
+
+:::warning[You had FoxyFace v1?]
+
+Do not lose your settings, see [Update FoxyFace](/FoxyFace/install-update-uninstall/Update-FoxyFace.md#from-v1-to-v2).
 
 :::
-
-<br/>
 
 ## Error 0xc06d007e or similar
 ![FoxyFaceCrash](/images/FoxyFace/install-update-uninstall/install/FoxyFaceCrash.png)<br />
@@ -35,4 +38,4 @@ To run FoxyFace on an outdated Windows version, follow these steps:
 
 ## The program does not start
 
-The program should have created a file "latest.log", this file will be needed when you want to report a bug on GitHub Issues or Discord \#Jeka8833. 
+FoxyFace creates the file `latest.log` in its folder. [Send it to the developer](/Troubleshooting.md#report-a-problem), and we will find the reason.

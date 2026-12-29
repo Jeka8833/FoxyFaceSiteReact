@@ -19,12 +19,12 @@
     "@docusaurus/core": "3.10.2",
     "@docusaurus/faster": "3.10.2",
     "@docusaurus/preset-classic": "3.10.2",
-    "@mdx-js/react": "^3.0.0",
-    "clsx": "^2.0.0",
-    "prism-react-renderer": "^2.3.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "bootstrap-icons": "^1.13.1",
+    "@mdx-js/react": "^3.1.1",
+    "clsx": "^2.1.1",
+    "prism-react-renderer": "^2.4.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "bootstrap-icons": "^1.13.2",
     "react-bootstrap": "^2.10.10",
     "react-device-detect": "^2.2.3"
   },
@@ -32,9 +32,9 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
-    "@types/react": "^19.0.0",
-    "typescript": "~6.0.2",
-    "wrangler": "^4.129.0"
+    "@types/react": "^19.3.4",
+    "typescript": "~7.1.2",
+    "wrangler": "^4.177.0"
   },
   "browserslist": {
     "production": [
@@ -52,9 +52,9 @@
     "node": ">=20.0"
   },
   "allowScripts": {
-    "@swc/core@1.16.1": true,
-    "core-js@3.50.0": true,
-    "esbuild@0.28.1": true,
-    "workerd@1.20260903.1": true
+    "@swc/core@1.16.32": true,
+    "core-js@3.52.0": true,
+    "esbuild@0.28.2": true,
+    "workerd@1.20261217.1": true
   }
 }

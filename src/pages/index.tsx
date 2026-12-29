@@ -27,9 +27,6 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 import NavbarColorModeToggle from "@theme/Navbar/ColorModeToggle";
 import {registerListener} from "../util/DocusaurusBootstrapThemeSync";
 
-const VRCFT_WINDOWS_LINK = "https://store.steampowered.com/app/3329480/VRCFaceTracking/";
-const VRCFT_MAC_LINUX_LINK = "/docs/FirstSetup/Install-VRCFaceTracking-Avalonia";
-
 const FOXYFACE_WINDOWS_LINK = "/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-Windows";
 const FOXYFACE_MAC_LINK = "/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-macOS";
 const FOXYFACE_LINUX_LINK = "/docs/FoxyFace/install-update-uninstall/install/Install-FoxyFace-Linux";
@@ -43,21 +40,14 @@ export default function Home(): ReactNode {
     const [showImageInfoModal, setShowImageInfoModal] = useState(false);
     const [showVRChatSetupModal, setShowVRChatSetupModal] = useState(false);
 
-    const [vrcftLink, setVrcftLink] = useState(VRCFT_WINDOWS_LINK);
-    const [vrcftOS, setVrcftOS] = useState("Windows");
-
     const [foxyFaceLink, setFoxyFaceLink] = useState(FOXYFACE_WINDOWS_LINK);
     const [foxyFaceOS, setFoxyFaceOS] = useState("Windows");
 
     useEffect(() => {
         if (isMacOs) {
-            setVrcftLink(VRCFT_MAC_LINUX_LINK);
-            setVrcftOS("macOS");
             setFoxyFaceLink(FOXYFACE_MAC_LINK);
             setFoxyFaceOS("macOS");
         } else if (osName === "Linux") {
-            setVrcftLink(VRCFT_MAC_LINUX_LINK);
-            setVrcftOS("Linux");
             setFoxyFaceLink(FOXYFACE_LINUX_LINK);
             setFoxyFaceOS("Linux");
         }
@@ -79,7 +69,6 @@ export default function Home(): ReactNode {
                         "applicationCategory": "UtilitiesApplication",
                         "operatingSystem": "Windows, macOS, Linux",
                         "softwareRequirements": [
-                            "VRCFaceTracking",
                             "VRChat"
                         ],
                         "offers": {
@@ -194,60 +183,37 @@ export default function Home(): ReactNode {
                             </Card>
                         </Col>
                         <Col>
-                            <Card className="h-100 border shadow-lg">
+                            <Card className="h-100 border shadow-lg border-success">
                                 <Card.Body>
-                                    <Card.Title as="h3">Install VRCFaceTracking App</Card.Title>
+                                    <Card.Title as="h3">Turn On OSC in VRChat</Card.Title>
                                     <Card.Subtitle className="mb-2 text-body-secondary">
                                         <Badge bg="primary" className="m-1">Step 2</Badge>
+                                        <Badge bg="danger" className="m-1">Important</Badge>
                                     </Card.Subtitle>
                                     <hr/>
-                                    <Card.Text>This application sends avatar control commands to VRChat.</Card.Text>
+                                    <Card.Text>FoxyFace moves your avatar through OSC. It is
+                                        turned off by default, the face tracking of the avatar too.</Card.Text>
                                 </Card.Body>
                                 <Card.Footer>
-                                    <Dropdown as={ButtonGroup}>
-                                        <Button as="a" href={vrcftLink} variant="primary"
-                                                rel="noopener noreferrer nofollow" target="_blank">
-                                            Download for {vrcftOS}
-                                        </Button>
-                                        <Dropdown.Toggle split variant="primary" id="dropdown-vrcft-os-override"/>
-                                        <Dropdown.Menu>
-                                            <Dropdown.Item onClick={() => {
-                                                setVrcftLink(VRCFT_WINDOWS_LINK);
-                                                setVrcftOS("Windows");
-                                            }}>
-                                                Windows
-                                            </Dropdown.Item>
-                                            <Dropdown.Item onClick={() => {
-                                                setVrcftLink(VRCFT_MAC_LINUX_LINK);
-                                                setVrcftOS("macOS");
-                                            }}>
-                                                macOS
-                                            </Dropdown.Item>
-                                            <Dropdown.Item onClick={() => {
-                                                setVrcftLink(VRCFT_MAC_LINUX_LINK);
-                                                setVrcftOS("Linux");
-                                            }}>
-                                                Linux
-                                            </Dropdown.Item>
-                                        </Dropdown.Menu>
-                                    </Dropdown>
+                                    <Button onClick={() => setShowVRChatSetupModal(true)}>See guide</Button>
                                 </Card.Footer>
                             </Card>
                         </Col>
                         <Col>
                             <Card className="h-100 border shadow-lg border-success">
                                 <Card.Body>
-                                    <Card.Title as="h3">Install VRCFT Module</Card.Title>
+                                    <Card.Title as="h3">Update Babble NN</Card.Title>
                                     <Card.Subtitle className="mb-2 text-body-secondary">
                                         <Badge bg="primary" className="m-1">Step 3</Badge>
+                                        <Badge bg="danger" className="m-1">Important</Badge>
                                     </Card.Subtitle>
                                     <hr/>
-                                    <Card.Text>Install the FoxyFaceVRCFTInterface module, it connects the FoxyFace and
-                                        VRCFaceTracking applications.</Card.Text>
+                                    <Card.Text>To better track your cheeks and tongue, you need to update the neural
+                                        network from Project Babble.</Card.Text>
                                 </Card.Body>
                                 <Card.Footer>
                                     <Button as="a"
-                                            href="/docs/FoxyFaceVRCFTInterface/install-update-uninstall/install/Install-Module-from-Module-Registry"
+                                            href="/docs/FoxyFace/ui/babble/Update-Babble-Model"
                                             target="_blank">See guide</Button>
                                 </Card.Footer>
                             </Card>
@@ -282,36 +248,18 @@ export default function Home(): ReactNode {
                         <Col>
                             <Card className="h-100 border shadow-lg">
                                 <Card.Body>
-                                    <Card.Title as="h3">VRChat Setup</Card.Title>
+                                    <Card.Title as="h3">Auto Calibration</Card.Title>
                                     <Card.Subtitle className="mb-2 text-body-secondary">
                                         <Badge bg="primary" className="m-1">Step 2</Badge>
-                                        <Badge bg="danger" className="m-1">Important</Badge>
                                     </Card.Subtitle>
                                     <hr/>
-                                    <Card.Text>You need to enable face tracking in the VRChat settings, everything is
-                                        turned off by default.</Card.Text>
-                                </Card.Body>
-                                <Card.Footer>
-                                    <Button onClick={() => setShowVRChatSetupModal(true)}>See guide</Button>
-                                </Card.Footer>
-                            </Card>
-                        </Col>
-                        <Col>
-                            <Card className="h-100 border shadow-lg">
-                                <Card.Body>
-                                    <Card.Title as="h3">Update Babble NN</Card.Title>
-                                    <Card.Subtitle className="mb-2 text-body-secondary">
-                                        <Badge bg="primary" className="m-1">Step 3</Badge>
-                                        <Badge bg="danger" className="m-1">Important</Badge>
-                                    </Card.Subtitle>
-                                    <hr/>
-                                    <Card.Text>To better track your cheeks and tongue, you need to update the neural
-                                        network from Project Babble.</Card.Text>
+                                    <Card.Text>Every face is different. Show FoxyFace your calm face and your strongest
+                                        movements, and the avatar repeats them much better.</Card.Text>
                                 </Card.Body>
                                 <Card.Footer>
                                     <Button as="a"
-                                            href="/docs/FoxyFace/ui/babble/Update-Babble-Model" target="_blank">See
-                                        guide</Button>
+                                            href="/docs/FoxyFace/ui/calibration/Auto-Calibration"
+                                            target="_blank">See guide</Button>
                                 </Card.Footer>
                             </Card>
                         </Col>
@@ -320,7 +268,7 @@ export default function Home(): ReactNode {
                                 <Card.Body>
                                     <Card.Title as="h3">Setup Head & Hand Tracking</Card.Title>
                                     <Card.Subtitle className="mb-2 text-body-secondary">
-                                        <Badge bg="primary" className="m-1">Step 4</Badge>
+                                        <Badge bg="primary" className="m-1">Step 3</Badge>
                                     </Card.Subtitle>
                                     <hr/>
                                     <Card.Text>Set up Selfie Expression to track head rotation, torso, and hand. There
@@ -331,6 +279,24 @@ export default function Home(): ReactNode {
                                     <Button as="a"
                                             href="/docs/FoxyFace/ui/vrcft/headrotation/Head-Rotation" target="_blank">See
                                         guide</Button>
+                                </Card.Footer>
+                            </Card>
+                        </Col>
+                        <Col>
+                            <Card className="h-100 border shadow-lg">
+                                <Card.Body>
+                                    <Card.Title as="h3">Connect Other Apps</Card.Title>
+                                    <Card.Subtitle className="mb-2 text-body-secondary">
+                                        <Badge bg="primary" className="m-1">Optional</Badge>
+                                    </Card.Subtitle>
+                                    <hr/>
+                                    <Card.Text>FoxyFace can also send your face to ChilloutVR, Warudo, Unreal Engine and
+                                        VRCFaceTracking, to several apps at once.</Card.Text>
+                                </Card.Body>
+                                <Card.Footer>
+                                    <Button as="a"
+                                            href="/docs/Programs/"
+                                            target="_blank">See guide</Button>
                                 </Card.Footer>
                             </Card>
                         </Col>
@@ -365,9 +331,18 @@ export default function Home(): ReactNode {
                                 Connecting to other programs for VTube
                             </Accordion.Header>
                             <Accordion.Body>
-                                You can't do this directly, see <a
-                                href="https://github.com/Jeka8833/FoxyFace/discussions/4" rel="noopener noreferrer"
-                                target="_blank">this post</a>.
+                                FoxyFace sends your face to Warudo, Unreal Engine and all apps that understand
+                                iFacialMocap or Live Link Face. See <a href="/docs/Programs/">how to connect them</a>.
+                            </Accordion.Body>
+                        </Accordion.Item>
+                        <Accordion.Item eventKey="2">
+                            <Accordion.Header>
+                                Do I need VRCFaceTracking?
+                            </Accordion.Header>
+                            <Accordion.Body>
+                                No. Since version 2 FoxyFace moves the avatar in VRChat by itself. See <a
+                                href="/docs/Whats-New">what else is new</a> and <a
+                                href="/docs/Programs/VRCFaceTracking">when VRCFaceTracking is still useful</a>.
                             </Accordion.Body>
                         </Accordion.Item>
                     </Accordion>
@@ -408,7 +383,7 @@ export default function Home(): ReactNode {
                                                 </ListGroup.Item>
                                                 <ListGroup.Item>
                                                     <a className="text-decoration-none"
-                                                       href="mailto:mail@foxyface@jeka8833.pp.ua">
+                                                       href="mailto:foxyface@jeka8833.pp.ua">
                                                         <i className="bi bi-envelope-fill"></i> foxyface@jeka8833.pp.ua
                                                     </a>
                                                 </ListGroup.Item>

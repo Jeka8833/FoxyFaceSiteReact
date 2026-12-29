@@ -4,65 +4,70 @@ title: Manual Calibration
 
 # Manual Calibration
 
-## Introduction
+Here you can change every number of every part of the face. Try [Auto Calibration](/FoxyFace/ui/calibration/Auto-Calibration.md) first, usually it is enough.
 
-### How do I open the Manual Calibration window?
+## How do I open the Manual Calibration window?
 
-1. Start the FoxyFace program if it is not running.
-2. Click on the "Settings" button as shown in the figure:<br />![OpenProcessingSettings](/images/FoxyFace/calibration/manual/OpenProcessingSettings.png)<br /><br />
-3. You will see the Manual Calibration window open.
+Press **Settings** under the word **Processing**.
 
-<br/>
+![The button Settings of Processing](/images/v2/main/OpenManualCalibration@2x.png)
 
-## Description of tabs
-### Head Global
+## What is in the window
 
-This tab contains the head position and rotation settings. 
+![The window Manual Calibration](/images/v2/calibration/ManualWindow@2x.png)
+
+1. Three tabs: **Head Upper** has the eyes and the brows, **Head Bottom** the mouth, the jaw, the cheeks, the nose and the tongue, **Head Global** the position and the rotation of the head.
+2. **Full Reset**: returns the default values of the whole window, also the result of Auto Calibration and all filters and curves.
+3. **[Global Smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#global-smoothing)**: removes trembling of the whole face.
+4. **Apply and Save**: press it when you have changed something.
+
+## One parameter
+
+The numbers below correspond to the numbers in the picture:
+
+![The parts of one parameter](/images/v2/calibration/Parameter@2x.png)
+
+1. **Name and value.** The number that the neural network gives now. Without a number the camera does not see your face. [Here is a picture for every movement](https://blendshaperouter.jeka8833.pp.ua/reference/shapes/).
+2. **Source.** Which neural network gives the value:
+   - **Auto**: FoxyFace chooses by itself, the brackets show what it has chosen.
+   - **Disabled**: the parameter is off for all apps. If you want to turn it off only for one avatar, use [Check Avatar](/FoxyFace/ui/output/Check-Avatar.md).
+   - **MediaPipe**, **MediaPipe Tongue**, **Babble**: always this neural network. A gray one is turned off in its settings.
+3. **[Filter and Curve](/FoxyFace/ui/calibration/Filter-and-Curve.md)**: against trembling, and for the sensitivity.
+4. **Neutral**: the value of your calm face. The avatar gets `0`.
+5. **Max Positive**: the value of your strongest movement. The avatar gets `1`.
+6. **Output**: what apps get. **Nothing** means that they get nothing: there is no face, or the neural network is off.
+7. **The same as a bar.** It is the quickest way to see trembling.
+
+Parameters with two directions, such as the eyes and the position of the head, also have **Max Negative**. There the avatar gets `-1`.
+
+![From 0.12 to 0.65 becomes from 0 to 1](/images/v2/diagrams/Calibration.svg)
+
+### How do I find the right numbers?
+
+1. Make a calm face and look at the number (1). Write it into **Neutral**, or a little more.
+2. Do the strongest movement and look at the number again. Write it into **Max Positive**, or a little less.
+3. Press **Apply and Save**.
+
+For example, the tongue comes out by itself, and `TongueOut` shows `0.2` while your mouth is closed. Set **Neutral** to `0.3`.
+
+### Red text
+
+| Text                      | What to do                                                                                      |
+|---------------------------|-------------------------------------------------------------------------------------------------|
+| **Collision with ...**    | Two parameters do the same, for example `CheekPuff` and `CheekPuffLeft`. Turn off one of them   |
+| **Negative > Neutral**    | Make **Max Negative** smaller than **Neutral**                                                  |
+| **Positive \< Neutral**   | Make **Max Positive** larger than **Neutral**                                                   |
+
+## Head Global
+
+![The tab Head Global](/images/v2/calibration/HeadGlobal@2x.png)
+
+- **Center Head Rotation > Reset** forgets the center of the head from [Auto Calibration](/FoxyFace/ui/calibration/Auto-Calibration.md).
+- **HeadPitch** is up and down, **HeadYaw** is left and right, **HeadRoll** is to the shoulder. They do not have Neutral and Max, you can calibrate them only automatically: choose `HeadRotation`.
+- **HeadX**, **HeadY** and **HeadZ** are the position of the head. HeadX is turned off by default. Warudo and similar apps get the position only after you have calibrated its neutral pose.
 
 :::warning
 
-Almost no avatar currently supports these parameters, so you will have to make your own avatar or use [Selfie Expression](https://wiki.vrchat.com/wiki/Selfie_Expression), see instructions [here](/FoxyFace/ui/vrcft/headrotation/Head-Rotation.md).
+Few avatars in VRChat can turn the head this way. See [Head Rotation](/FoxyFace/ui/vrcft/headrotation/Head-Rotation.md).
 
 :::
-
-#### Center Head Rotation -> Reset Button
-
-Resets the head rotation calibration you may have performed with [Auto Calibration](/FoxyFace/ui/calibration/Auto-Calibration.md).
-
-### Head Upper
-
-This tab contains eyebrow and eye settings.
-
-### Head Bottom
-
-This tab contains settings for the tongue, cheeks, nose and mouth.
-
-<br/>
-
-## Example description for one of the parameters
-
-![ManualCalibrationEntryExample](/images/FoxyFace/calibration/manual/ManualCalibrationEntryExaple.png)<br /><br />
-Here is an example of a description of one of the parameters (The numbering in the list below matches the numbering in the photo above):
-1. Parameter Name & Value:
-> Shows the name of the parameter and its current value. Most of the descriptions of parameter names can be found [here](https://arkit-face-blendshapes.com/). The parameter value may not be displayed if no face is detected.
-2. Parameter Source:
-> There are several sources:
-> - Disabled - Indicates that the parameter is disabled and will not be passed to VRChat.
-> - MediaPipe - Indicates that the parameter value will be taken from the output of the MediaPipe neural networks.
-> - Babble - Indicates that the parameter value will be taken from the output of the Project Babble neural network.
-3. Max Negative:
-> This is the lower limit for the value of the input parameter at which the output parameter will be equal to `-1`. The value will be used in the [linear interpolation formula](https://en.wikipedia.org/wiki/Linear_interpolation).
-4. Neutral:
->This is the value of the input parameter at which the output parameter will be equal to 0. The value will be used in the [linear interpolation formula](https://en.wikipedia.org/wiki/Linear_interpolation).
-5. Max Positive:
->This is the upper limit for the value of the input parameter at which the output parameter will be equal to `1`.The value will be used in the [linear interpolation formula](https://en.wikipedia.org/wiki/Linear_interpolation).
-6. Output Value (number form) & Warning message
-> "Output:" field:
-> - This displays the final numerical **output value** that will be sent to VRChat for this parameter. If no face is detected, the neural network is turned off, or the parameter conflicts with another parameter, the output value will be "Nothing".
-> 
-> "Warning:" field:
-> - "Collision with \<name\>" - This means that you need to decide which parameter is better to turn off, this one or the parameter that collided with it.
-> - "Negative > Neutral" - To clear this warning, you need to increase "Neutral" until it exceeds "Negative", or decrease "Max Negative" until it is less than "Neutral".
-> - "Positive < Neutral" - To clear this warning, you need to decrease "Neutral" until it is less than "Positive", or increase "Max Positive" until it exceeds "Neutral".
-7. Output Value (percentage bar form):
->Here you'll see the output value sent to VRChat, displayed as a percentage bar. This rapid update provides immediate feedback, allowing you to observe even the most subtle parameter fluctuations. This visualization will be helpful for fine-tuning parameter smoothing filters, such as [Mincutoff / Beta](/FoxyFace/ui/babble/Babble-Settings.md#mincutoff--beta) for Project Babble's neural network.

@@ -54,6 +54,18 @@ const config: Config = {
                     // Remove this to remove the "edit this page" links.
                     editUrl:
                         'https://github.com/Jeka8833/FoxyFaceSiteReact/tree/master',
+                    // The folder "docs" is v2 and stays at /docs/, the FoxyFace app opens these addresses.
+                    lastVersion: 'current',
+                    versions: {
+                        current: {
+                            label: 'v2',
+                        },
+                        v1: {
+                            label: 'v1',
+                            path: 'v1',
+                            banner: 'unmaintained',
+                        },
+                    },
                 },
                 blog: false,
             } satisfies Preset.Options,
@@ -82,6 +94,10 @@ const config: Config = {
                     label: 'Documentation',
                 },
                 //{to: '/blog', label: 'Blog', position: 'left'},
+                {
+                    type: 'docsVersionDropdown',
+                    position: 'right',
+                },
                 {
                     href: 'https://github.com/Jeka8833/FoxyFace',
                     label: 'GitHub',

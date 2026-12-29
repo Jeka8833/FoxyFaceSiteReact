@@ -4,16 +4,25 @@ title: Remote FoxyFace
 
 # Remote FoxyFace
 
+The camera is on one computer, and VRChat works on another one. VRChat tells about its avatar only to apps on its own computer, so here you **do need VRCFaceTracking**.
+
+![FoxyFace on the computer with the camera sends the face to VRCFaceTracking on the computer with VRChat](/images/v2/diagrams/AnotherComputer.svg)
+
 :::danger[IMPORTANT]
 
-Computers must be on the same local network (Be connected to the same router). Public Wi-Fi in a cafe or hostel that you don't control **probably won't work** because they have [client isolation](https://support.denon.com/app/answers/detail/a_id/3746/~/wireless%2C-ap-or-client-isolation#:~:text=Wireless%20Isolation%2C%20sometimes%20called%20Client,network%20by%20a%20wired%20connection.) enabled.
+Both computers must be in the same local network (connected to the same router). Public Wi-Fi in a cafe or hostel **probably will not work**, because it does not let devices see each other.
 
 :::
 
-To install FoxyFace on another computer and send information to VRCFT (the primary computer), follow these steps:
-1. **Turn off all [VPNs](https://en.wikipedia.org/wiki/Virtual_private_network)** on the computer running VRCFT and on the computer running FoxyFace, if you know what a VPN is! Once you are able to establish a connection between VRCFT and FoxyFace you can try to enable VPN if you need it.
-2. You will need to disable the Windows Firewall (Make Network Private) for the two computers. Here are the instructions for [Windows 10](https://www.lifewire.com/change-networks-to-private-on-windows-10-5185933) or [Windows 11](https://winaero.com/how-to-make-network-private-or-public-in-windows-11/).
-3. \[Optional\] In some cases, you may need to restart your computer to apply the firewall settings.
-4. [Install](/FoxyFace/FoxyFace.md) and run the FoxyFace program on a computer with a webcam.
-5. Run the VRCFT program on a computer that does not have a webcam.
-6. [Check the connection between FoxyFace and VRCFT](/FoxyFace/connection/Check-Connection.md)
+1. **Turn off all [VPNs](https://en.wikipedia.org/wiki/Virtual_private_network)** on both computers. When everything works, you can try to turn them on again.
+2. Make the network private on both computers, so the Windows firewall does not block the connection. Instructions for [Windows 10](https://www.lifewire.com/change-networks-to-private-on-windows-10-5185933) and [Windows 11](https://winaero.com/how-to-make-network-private-or-public-in-windows-11/). Sometimes you have to restart the computer after that.
+3. On the computer **with the camera** [install](/FoxyFace/install-update-uninstall/install/Install-FoxyFace.md) and start FoxyFace.
+4. On the computer **with VRChat** [install VRCFaceTracking and the module](/Programs/VRCFaceTracking.md#installation), then start VRCFaceTracking.
+5. On the computer **with the camera** open [Output](/FoxyFace/ui/output/Output.md) and press **Allow**. You need it only once.
+
+   ![The question about another computer](/images/v2/output/Allow@2x.png)
+
+6. The module waits only 60 seconds. If you were late, start VRCFaceTracking again.
+7. [Check the connection](/Programs/VRCFaceTracking.md#check-the-connection).
+
+The question does not appear? Do the [manual connection](/Programs/VRCFaceTracking.md#manual-connection).

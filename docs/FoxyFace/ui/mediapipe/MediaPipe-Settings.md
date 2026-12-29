@@ -4,57 +4,54 @@ title: MediaPipe Settings
 
 # MediaPipe Settings
 
-## Introduction
+MediaPipe is the main neural network. It finds your face and sees the eyes, the brows, the mouth, the jaw and the head. MediaPipe Tongue and Babble work only if MediaPipe sees your face.
 
-### How do I open the MediaPipe Settings?
+![Which neural network sees which part of the face](/images/v2/diagrams/Trackers.svg)
 
-1. Start the FoxyFace program if it is not running.
-2. Click on the "Settings" button as shown in the figure:<br />![OpenMediaPipeSettings](/images/FoxyFace/mediapipe/settings/OpenMediaPipeSettings.png)<br /><br />
-3. You will see the MediaPipe Settings window open.
+## How do I open the MediaPipe Settings?
+
+Press **Settings** under the word **MediaPipe**.
+
+![The button Settings of MediaPipe](/images/v2/main/OpenMediaPipeSettings@2x.png)
 
 ### How do I open the MediaPipe Preview?
 
-1. Start the FoxyFace program if it is not running.
-2. Click on the "Settings" button as shown in the figure:<br />![OpenMediaPipePreview](/images/FoxyFace/mediapipe/settings/OpenMediaPipePreview.png)<br /><br />
-3. You will see the MediaPipe Preview window open.
+Press **Preview** under the word **MediaPipe**.
 
-### What is FPS in the MediaPipe category?
+![The button Preview of MediaPipe](/images/v2/main/OpenMediaPipePreview@2x.png)
 
-This value represents how many images per second the MediaPipe neural networks processes.
+Green points must lie on your face and move together with it:
 
-More information can be found [here](https://en.wikipedia.org/wiki/Frame_rate).
+![Green points on the face](/images/v2/mediapipe/MediaPipePreview@2x.png)
 
-### What is Latency in the MediaPipe category?
+If you see "No image", MediaPipe does not find your face:
 
-Latency in MediaPipe refers to the average time (in milliseconds) from when a camera frame is requested to when it's completely processed by the MediaPipe neural networks. 
+![The picture "No image"](/images/v2/mediapipe/NoImage@2x.png)
 
-More information can be found [here](https://en.wikipedia.org/wiki/Latency_(engineering)).
+Look at [the light and the position of the camera](/FoxyFace/ui/camera/Camera-Settings.md#improving-the-quality-of-facial-tracking) and at [Width and Height](/FoxyFace/ui/camera/Camera-Settings.md#width-and-height).
 
-<br/>
+### What are FPS and Latency?
 
-## Description of the available MediaPipe options
+**FPS** is how many pictures per second MediaPipe processes. **Latency** is how much time it needs from the camera to the result, in milliseconds. A smaller latency is better.
 
+## Description of the options
 
-:::warning
-
-Don't forget to click the "Apply and Save" button after changing the settings!
-
-:::
+![The options of MediaPipe](/images/v2/mediapipe/MediaPipeOptions@2x.png)
 
 ### Enable FPS Limit / Max FPS Limit
 
-Enabling the option will result in FPS limitation. This is necessary to reduce the load on your PC. 
-
-For example, when [Selfie Expression](https://wiki.vrchat.com/wiki/Selfie_Expression) has too much lag due to CPU load and you are not comfortable with it, you can reduce the CPU load by setting the "Max FPS Limit" in FoxyFace.
+Limits the number of pictures per second (1). Use it if your computer is slow, for example if [Selfie Expression](/FoxyFace/ui/vrcft/headrotation/Setup-Selfie-Expression.md) lags. The smaller the number, the less smoothly the avatar moves.
 
 ### Min face detection / face presence / tracking confidence
 
+How sure MediaPipe must be that it sees a face (2). Decrease the numbers only if the preview shows "No image", although the camera sees your face well. Google describes [every number](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker).
+
 :::warning
 
-To apply the changed options, you need to click on the "Apply and Save" button and then **restart** the FoxyFace application.
+These numbers work only after you press **Apply and Save** (3) and **start FoxyFace again**.
 
 :::
 
-These parameters are responsible for the accuracy of face detection. A description of each option can be found [here](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker).
+### Try using GPU acceleration
 
-Changing these options is only necessary if MediaPipe Preview Window shows "No Image" even if you are looking into the camera.
+This option is only on Linux and macOS. MediaPipe uses the video card if it can. If MediaPipe does not work, turn it off and start FoxyFace again.

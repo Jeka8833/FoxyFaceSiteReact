@@ -15,6 +15,11 @@ import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
 const sidebars: SidebarsConfig = {
     tutorialSidebar: [
         {
+            type: 'doc',
+            label: 'What’s New in v2',
+            id: 'Whats-New',
+        },
+        {
             type: 'category',
             label: 'Installation and First Setup',
             link: {
@@ -33,29 +38,19 @@ const sidebars: SidebarsConfig = {
                         {
                             type: 'doc',
                             label: 'Android or iOS',
-                            id: 'FoxyFace/connection/Connect-DroidCam'
+                            id: 'FoxyFace/connection/Connect-DroidCam',
                         },
                         {
                             type: 'doc',
                             label: 'Another PC',
-                            id: 'FoxyFace/connection/Remoute-FoxyFace'
+                            id: 'FoxyFace/connection/Remoute-FoxyFace',
                         },
                     ],
                 },
                 {
                     type: 'doc',
-                    label: 'Check connection between App and Module',
-                    id: 'FoxyFace/connection/Check-Connection'
-                },
-                {
-                    type: 'doc',
-                    label: 'Installing VRCFaceTracking on Linux/MacOS',
-                    id: 'FirstSetup/Install-VRCFaceTracking-Avalonia'
-                },
-                {
-                    type: 'doc',
                     label: 'Update Project Babble',
-                    id: 'FoxyFace/ui/babble/Update-Babble-Model'
+                    id: 'FoxyFace/ui/babble/Update-Babble-Model',
                 },
                 {
                     type: 'category',
@@ -68,12 +63,57 @@ const sidebars: SidebarsConfig = {
                         {
                             type: 'doc',
                             label: 'Install DeskyMode',
-                            id: 'FoxyFace/ui/vrcft/headrotation/Install-DeskyMode'
+                            id: 'FoxyFace/ui/vrcft/headrotation/Install-DeskyMode',
                         },
                         {
                             type: 'doc',
                             label: 'Setup Selfie Expression',
-                            id: 'FoxyFace/ui/vrcft/headrotation/Setup-Selfie-Expression'
+                            id: 'FoxyFace/ui/vrcft/headrotation/Setup-Selfie-Expression',
+                        },
+                    ],
+                },
+            ],
+        },
+        {
+            type: 'category',
+            label: 'Connect an App',
+            link: {
+                type: 'doc',
+                id: 'Programs/Programs',
+            },
+            items: [
+                {
+                    type: 'doc',
+                    label: 'VRChat',
+                    id: 'Programs/VRChat',
+                },
+                {
+                    type: 'doc',
+                    label: 'ChilloutVR',
+                    id: 'Programs/ChilloutVR',
+                },
+                {
+                    type: 'doc',
+                    label: 'Warudo and Others',
+                    id: 'Programs/Warudo',
+                },
+                {
+                    type: 'doc',
+                    label: 'Unreal Engine',
+                    id: 'Programs/Unreal-Engine',
+                },
+                {
+                    type: 'category',
+                    label: 'VRCFaceTracking',
+                    link: {
+                        type: 'doc',
+                        id: 'Programs/VRCFaceTracking',
+                    },
+                    items: [
+                        {
+                            type: 'doc',
+                            label: 'Install on Linux/macOS',
+                            id: 'FirstSetup/Install-VRCFaceTracking-Avalonia',
                         },
                     ],
                 },
@@ -106,83 +146,117 @@ const sidebars: SidebarsConfig = {
                                 {
                                     type: 'doc',
                                     label: 'Windows',
-                                    id: 'FoxyFace/install-update-uninstall/install/Install-FoxyFace-Windows'
+                                    id: 'FoxyFace/install-update-uninstall/install/Install-FoxyFace-Windows',
                                 },
                                 {
                                     type: 'doc',
                                     label: 'Linux',
-                                    id: 'FoxyFace/install-update-uninstall/install/Install-FoxyFace-Linux'
+                                    id: 'FoxyFace/install-update-uninstall/install/Install-FoxyFace-Linux',
                                 },
                                 {
                                     type: 'doc',
                                     label: 'macOS',
-                                    id: 'FoxyFace/install-update-uninstall/install/Install-FoxyFace-macOS'
+                                    id: 'FoxyFace/install-update-uninstall/install/Install-FoxyFace-macOS',
                                 },
                             ],
                         },
                         {
                             type: 'doc',
                             label: 'Update',
-                            id: 'FoxyFace/install-update-uninstall/Update-FoxyFace'
+                            id: 'FoxyFace/install-update-uninstall/Update-FoxyFace',
                         },
                         {
                             type: 'doc',
                             label: 'Uninstall',
-                            id: 'FoxyFace/install-update-uninstall/Uninstall-FoxyFace'
+                            id: 'FoxyFace/install-update-uninstall/Uninstall-FoxyFace',
+                        },
+                    ],
+                },
+                {
+                    type: 'doc',
+                    label: 'Main Window and Menu',
+                    id: 'FoxyFace/ui/main/Main-Window',
+                },
+                {
+                    type: 'doc',
+                    label: 'Camera',
+                    id: 'FoxyFace/ui/camera/Camera-Settings',
+                },
+                {
+                    type: 'doc',
+                    label: 'MediaPipe',
+                    id: 'FoxyFace/ui/mediapipe/MediaPipe-Settings',
+                },
+                {
+                    type: 'doc',
+                    label: 'MediaPipe Tongue',
+                    id: 'FoxyFace/ui/tongue/MediaPipe-Tongue-Settings',
+                },
+                {
+                    type: 'doc',
+                    label: 'Babble',
+                    id: 'FoxyFace/ui/babble/Babble-Settings',
+                },
+                {
+                    type: 'category',
+                    label: 'Processing: Calibration',
+                    link: {
+                        type: 'doc',
+                        id: 'FoxyFace/ui/calibration/FoxyFace-Calibration',
+                    },
+                    items: [
+                        {
+                            type: 'doc',
+                            label: 'Auto Calibration',
+                            id: 'FoxyFace/ui/calibration/Auto-Calibration',
+                        },
+                        {
+                            type: 'doc',
+                            label: 'Manual Calibration',
+                            id: 'FoxyFace/ui/calibration/Manual-Calibration',
+                        },
+                        {
+                            type: 'doc',
+                            label: 'Filter and Curve',
+                            id: 'FoxyFace/ui/calibration/Filter-and-Curve',
                         },
                     ],
                 },
                 {
                     type: 'category',
-                    label: 'UI Help',
+                    label: 'Output',
+                    link: {
+                        type: 'doc',
+                        id: 'FoxyFace/ui/output/Output',
+                    },
                     items: [
                         {
                             type: 'doc',
-                            label: 'Camera Category',
-                            id: 'FoxyFace/ui/camera/Camera-Settings'
+                            label: 'Who Moves Your Avatar?',
+                            id: 'FoxyFace/ui/output/Who-Moves-Your-Avatar',
                         },
                         {
                             type: 'doc',
-                            label: 'MediaPipe Category',
-                            id: 'FoxyFace/ui/mediapipe/MediaPipe-Settings'
-                        },
-                        {
-                            type: 'doc',
-                            label: 'Babble Category',
-                            id: 'FoxyFace/ui/babble/Babble-Settings'
-                        },
-                        {
-                            type: 'category',
-                            label: 'Processing Category',
-                            link: {
-                                type: 'doc',
-                                id: 'FoxyFace/ui/calibration/FoxyFace-Calibration',
-                            },
-                            items: [
-                                {
-                                    type: 'doc',
-                                    label: 'Auto Calibration',
-                                    id: 'FoxyFace/ui/calibration/Auto-Calibration',
-                                },
-                                {
-                                    type: 'doc',
-                                    label: 'Manual Calibration',
-                                    id: 'FoxyFace/ui/calibration/Manual-Calibration',
-                                },
-                            ],
-                        },
-                        {
-                            type: 'doc',
-                            label: 'VRCFT Category',
-                            id: 'FoxyFace/ui/vrcft/VRCFT-Settings'
+                            label: 'Check Avatar',
+                            id: 'FoxyFace/ui/output/Check-Avatar',
                         },
                     ],
+                },
+                {
+                    type: 'doc',
+                    label: 'Start Apps Automatically',
+                    id: 'FoxyFace/ui/main/Start-Apps-Automatically',
                 },
             ],
         },
         {
+            type: 'doc',
+            label: 'Something Does Not Work',
+            id: 'Troubleshooting',
+        },
+        {
             type: 'category',
-            label: 'FoxyFaceVRCFTInterface Module',
+            label: 'VRCFaceTracking Module (Optional)',
             link: {
                 type: 'doc',
                 id: 'FoxyFaceVRCFTInterface/FoxyFaceVRCFTInterface',

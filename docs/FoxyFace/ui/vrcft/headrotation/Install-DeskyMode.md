@@ -13,6 +13,9 @@ This instruction requires you to be skilled in adding modules to avatars. Though
 To track head rotation, follow these steps:
 1. [Install DeskyMode module.](https://github.com/kusomaigo/DeskyMode)
 2. Enable and configure module to your liking in the DeskyMode menu within VRChat.
+3. In FoxyFace [calibrate the neutral pose](/FoxyFace/ui/calibration/Auto-Calibration.md#calibrate-neutral-pose), the parameter `HeadRotation` must be selected.
+
+You do not need VRCFaceTracking: FoxyFace v2 sends the rotation of the head directly to VRChat.
 
 ## Ready-made avatars
 

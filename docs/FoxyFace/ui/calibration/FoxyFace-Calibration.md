@@ -1,17 +1,21 @@
 ---
-title: FoxyFace Calibration
+title: Calibration
 ---
 
-# FoxyFace Calibration
+# Calibration
 
-Parameter calibration offers two distinct methods:
-1. [Auto Calibration](/FoxyFace/ui/calibration/Auto-Calibration.md) - this method involves tensing particular facial muscles to automatically calibrate the desired parameters.
-2. [Manual Calibration](/FoxyFace/ui/calibration/Manual-Calibration.md) - with this method, you manually adjust parameters by entering values into dedicated fields.
+Every face is different. For one person a closed mouth is `0.0`, for another one `0.12`. Calibration tells FoxyFace where **your** calm face is and where your strongest movement is.
 
-If the cheek or tongue parameters are too unstable, consider [changing the filter settings for Project Babble's neural network](/FoxyFace/ui/babble/Babble-Settings.md#mincutoff--beta).
+![From 0.12 to 0.65 becomes from 0 to 1](/images/v2/diagrams/Calibration.svg)
 
-:::info
+## Which one do I need?
 
-Although Auto Calibration is designed to cover most scenarios, Manual Calibration is essential for advanced needs, such as switching parameter sources or fulfilling other unique requirements. Head rotation can only be adjusted during Automatic Calibration.
+- **[Auto Calibration](/FoxyFace/ui/calibration/Auto-Calibration.md)**. Start with it. You sit still for some seconds, then move your face. This is enough for most people.
+- **[Manual Calibration](/FoxyFace/ui/calibration/Manual-Calibration.md)**. Write the numbers yourself, choose another neural network for a parameter or turn the parameter off.
+- **[Filter and Curve](/FoxyFace/ui/calibration/Filter-and-Curve.md)**. Remove trembling, make a movement stronger or weaker.
 
-:::
+## What happens with a number
+
+![A neural network, Neutral and Max, a filter, a curve, apps](/images/v2/diagrams/ValueChain.svg)
+
+Everything on this way works for all apps. If one movement looks bad only on one avatar, use [Check Avatar](/FoxyFace/ui/output/Check-Avatar.md) instead.

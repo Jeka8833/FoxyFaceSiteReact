@@ -4,60 +4,71 @@ title: Auto Calibration
 
 # Auto Calibration
 
-## Introduction
+FoxyFace looks at your face and finds the right numbers by itself.
 
-### How do I open the Auto Calibration window?
+## How do I open the Auto Calibration window?
 
-1. Start the FoxyFace program if it is not running.
-2. Click on the "Auto Calibration" button as shown in the figure:<br />![OpenAutoCalibrationWindow](/images/FoxyFace/calibration/auto/OpenAutoCalibrationWindow.png)<br /><br />
-3. You will see the Auto Calibration window open.
+Press **Auto Calibration** under the word **Processing**.
 
-<br/>
+![The button Auto Calibration](/images/v2/main/OpenAutoCalibration@2x.png)
 
-## When should autocalibration be performed?
+## When should I do it?
 
-Automatic calibration should usually be performed when you notice that some parameter is not functioning correctly.
-<br/>
+- After the installation, and after you have [updated the Babble model](/FoxyFace/ui/babble/Update-Babble-Model.md).
+- When you have moved the camera.
+- When a part of the face does not work correctly, for example the mouth does not close.
 
-## List of parameters
-
-Not all parameter names can be understood just by reading them, so before starting calibration, it is advisable to familiarize yourself with the parameters. You can visually check some parameters [here](https://arkit-face-blendshapes.com/).
-<br/>
-
-## Description of tabs and examples of autocalibration
-
-### Calibrate Neutral Pose
-
-This tab allows you to calibrate your face in a neutral pose (This is when you have no emotions).
+Do the neutral pose first, then the max pose.
 
 :::tip
 
-There are some parameters that need to be calibrated separately. For example, if your mouth is closed and you try to calibrate the direction or bend of the tongue, the calibration will be poor because the camera cannot see the tongue.
+The names in the list are not always clear. [Here is a picture for every movement](https://blendshaperouter.jeka8833.pp.ua/reference/shapes/). `Left` and `Right` are your own left and right.
 
 :::
 
-To perform an autocalibration of the neutral position, you need to:
-1. Select the parameters you want to calibrate.
-2. Set the calibration start delay ("Delay Start (Seconds):").
-> The delay is needed so that you have time to switch to the open VRChat window to calibrate gaze and head position. If you do not plan to calibrate gaze or head position, you can set the delay to 0 seconds.
-3. Press the "Start Calibration" button.
-4. \[Optional\] Go to the VRChat window and look at the center of the game cursor.
-> This is necessary if you want to calibrate gaze, if not - skip this step.
-5. After hearing the sound signal that indicates the start, you need to sit still until you hear the end sound signal.
-6. Check the results and if necessary, recalibrate.
-> Sometimes, for example, the tongue spontaneously sticks out and autocalibration does not help, in this case, you need to do [manual calibration](/FoxyFace/ui/calibration/Manual-Calibration.md) by lowering the Neutral value of the tongue.
+## Calibrate Neutral Pose
 
-### Calibrate Max Pose
+FoxyFace learns how your **calm** face looks.
 
-This tab will help you calibrate the maximum values of tracked facial parameters.
+![The tab Calibrate Neutral Pose](/images/v2/calibration/AutoNeutral@2x.png)
 
-To perform an autocalibration of the maximum position, you need to:
-1. Select the parameters you want to calibrate.
-2. Press the "Start Calibration" button.
-3. In any order, tense the "muscles" on the face that you selected in step 1.
+1. Choose the parameters (1). The most important ones are already chosen, for the first time leave them as they are. A click on a line chooses it or removes the choice.
+2. Set the delay (2). In this time you can go to the VRChat window. If you do not calibrate the eyes and the head, set `0`.
+3. Press **Start Calibration** (3).
+4. Go to VRChat and look exactly at the center of the window.
+5. After the first sound do not move and do not smile for 3 seconds. The second sound means that it is done.
 
-<br/>
+:::tip
 
-## Error message when performing auto-calibration
+Calibrate the movements of the tongue separately. While your mouth is closed, the camera cannot see the tongue. So open your mouth, put the tongue out, choose only `TongueUp`, `TongueDown`, `TongueLeft`, `TongueRight` and similar parameters, and start.
 
-Most often, the error appears when the neural network cannot find your face, but sometimes it happens that you have turned off the parameter in the [Manual Calibration](/FoxyFace/ui/calibration/Manual-Calibration.md) menu or [turned off the neural network from Project Babble](/FoxyFace/ui/babble/Babble-Settings.md#use-babble-neural-network).
+:::
+
+## Calibrate Max Pose
+
+FoxyFace learns your **strongest** movements.
+
+![The tab Calibrate Max Pose](/images/v2/calibration/AutoMax@2x.png)
+
+1. Choose the parameters (1).
+2. Press **Start Calibration** (2). The button is now called **Stop Calibration**.
+3. Do all the chosen movements in any order: puff the cheeks, suck them, put the tongue out and move it. Do not use all your strength, a comfortable movement is enough.
+4. Press **Stop Calibration**. The sound means that it is done.
+
+:::warning
+
+Do every movement that you have chosen. If you choose `CheekPuffLeft`, but do not puff the cheek, FoxyFace thinks that a calm cheek is your strongest movement. Then the cheek of the avatar puffs all the time.
+
+:::
+
+## Calibration Fail
+
+This message appears if FoxyFace did not get any numbers:
+
+- The camera does not see your face. Open the [preview of MediaPipe](/FoxyFace/ui/mediapipe/MediaPipe-Settings.md#how-do-i-open-the-mediapipe-preview).
+- You have turned off the parameter in [Manual Calibration](/FoxyFace/ui/calibration/Manual-Calibration.md).
+- You have chosen the cheeks or the tongue, but [Babble is off](/FoxyFace/ui/babble/Babble-Settings.md#use-babble-neural-network).
+
+## It did not help
+
+If, for example, the tongue still comes out by itself, change the number `Neutral` by hand: [Manual Calibration](/FoxyFace/ui/calibration/Manual-Calibration.md#one-parameter).

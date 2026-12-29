@@ -1,0 +1,11 @@
+# Cloudflare Pages: addresses of v1 pages that v2 does not have. The pages themselves are in /docs/v1/
+/docs/FoxyFace/ui/vrcft/VRCFT-Settings /docs/FoxyFace/ui/output/ 301
+/docs/FoxyFace/ui/vrcft/VRCFT-Settings/ /docs/FoxyFace/ui/output/ 301
+/docs/FoxyFace/connection/Check-Connection /docs/Programs/VRCFaceTracking/#check-the-connection 301
+/docs/FoxyFace/connection/Check-Connection/ /docs/Programs/VRCFaceTracking/#check-the-connection 301
+/docs/FoxyFace/connection/Manual-Connection /docs/Programs/VRCFaceTracking/#manual-connection 301
+/docs/FoxyFace/connection/Manual-Connection/ /docs/Programs/VRCFaceTracking/#manual-connection 301
+/docs/FoxyFace/ui/babble /docs/FoxyFace/ui/babble/Babble-Settings/ 301
+/docs/FoxyFace/ui/babble/ /docs/FoxyFace/ui/babble/Babble-Settings/ 301
+/docs/FoxyFace/ui/camera/Camera-link-hub /docs/FoxyFace/ui/camera/Camera-Settings/ 301
+/docs/FoxyFace/ui/camera/Camera-link-hub/ /docs/FoxyFace/ui/camera/Camera-Settings/ 301

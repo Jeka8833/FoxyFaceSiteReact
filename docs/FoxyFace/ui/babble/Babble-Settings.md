@@ -4,75 +4,81 @@ title: Babble Settings
 
 # Babble Settings
 
-## Introduction
-### How do I open the Babble Settings?
+Babble is the neural network from [Project Babble](https://github.com/Project-Babble/ProjectBabble). FoxyFace uses it for the cheeks (puff and suck) and for the movements of the tongue.
 
-1. Start the FoxyFace program if it is not running.
-2. Click on the "Settings" button as shown in the figure:<br />![OpenBabbleSettings](/images/FoxyFace/babble/settings/OpenBabbleSettings.png)<br /><br />
-3. You will see the Babble Settings window open.
+## How do I open the Babble Settings?
+
+Press **Settings** under the word **Babble**. The sign ⚠️ means that you should [update the model](/FoxyFace/ui/babble/Update-Babble-Model.md).
+
+![The button Settings of Babble](/images/v2/main/OpenBabbleSettings@2x.png)
 
 ### How do I open the Babble Preview?
 
-1. Start the FoxyFace program if it is not running.
-2. Click on the "Preview" button as shown in the figure:<br />![OpenBabblePreview](/images/FoxyFace/babble/settings/OpenBabblePreview.png)<br /><br />
-3. You will see the Babble Preview window open.
+Press **Preview** under the word **Babble**.
 
-### What is FPS in the Babble category?
+![The button Preview of Babble](/images/v2/main/OpenBabblePreview@2x.png)
 
-This value represents how many images per second the Babble neural network processes.
+The preview shows what the neural network sees, only the lower part of the face without colors:
 
-More information can be found [here](https://en.wikipedia.org/wiki/Frame_rate).
+![The window Babble Camera Preview](/images/v2/babble/BabblePreview@2x.png)
 
-### What is Latency in the Babble category?
+### What are FPS and Latency?
 
-Latency in Babble refers to the average time (in milliseconds) from when a camera frame is requested to when it's completely processed by the Babble neural network. 
+**FPS** is how many pictures per second Babble processes. **Latency** is how much time it needs from the camera to the result, in milliseconds.
 
-More information can be found [here](https://en.wikipedia.org/wiki/Latency_(engineering)).
+## Description of the options
 
-<br/>
-
-## Description of the available Babble options
+![The options of Babble](/images/v2/babble/BabbleOptions@2x.png)
 
 :::warning
 
-Don't forget to click the "Apply and Save" button after changing the settings!
+Do not forget to press **Apply and Save** (6).
 
 :::
 
 ### Use Babble neural network
 
-This setting controls whether the Project Babble neural network is active or completely turned off. 
-
-Turning off the neural network can be beneficial if the FoxyFace app uses too many of your computer's resources. However, when the neural network is disabled, features like cheek and tongue tracking will not be available.
+Turns Babble on or off (1). If it is off, the cheeks do not puff and the tongue goes only in and out. Turn it off if your computer is slow and you do not need them.
 
 ### Max head up-down / left-right rotation degree
 
+Babble makes mistakes if you look far to the side. If your head is turned more than by these angles (2), Babble waits until you look at the camera again.
+
 :::info
 
-If "Use Babble neural network" is enabled but Babble Preview shows "No Image" the set maximum head rotation angle is likely too small. Try increasing the value.
+The preview of Babble shows "No image", but the preview of MediaPipe works? Then these angles are too small for the place of your camera. Increase them.
 
 :::
 
-This setting defines the maximum angle (up, down, left, or right) your head can rotate. Project Babble's neural network will temporarily turn off if your head turns to an angle larger than this specified value. This mechanism prevents unexpected or erratic neural network behavior when you make sharp or extreme head movements.
+### Custom Babble Model Path
 
-### Mincutoff / Beta
+The file with the neural network (3). See [Update Babble Model](/FoxyFace/ui/babble/Update-Babble-Model.md). The button **Reset Model Path** returns the old model that comes with FoxyFace.
 
-Adjusts the suppression of spikes and jitter of parameter values during face tracking.
+### Neural Network Settings
 
-These options are difficult for beginners to set up, but instructions on how to set them up can be found [here](https://gery.casiez.net/1euro/). You can also see the effects of changing OneEuroFilter parameters on the [demonstration site](https://gery.casiez.net/1euro/InteractiveDemo/). These sites will probably help you understand how to set up Mincutoff and Beta.
+They change only the speed (4). Leave the default values if everything works.
 
-### Custom Babble Model Path:
+| Option            | Meaning                                                                                                                                                                                                                  |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **CPU Wait Spin** | The processor does not sleep between two pictures. The latency can become a little smaller, but the processor has [more work](https://onnxruntime.ai/docs/performance/tune-performance/threading.html#thread-spinning-behavior) |
+| **Provider**      | What does the calculation. `Auto` is the best choice for almost everybody                                                                                                                                                |
+| **GPU Device ID** | Which video card to use if you have several: `0` is the first one, `1` the second one                                                                                                                                    |
+| **CPU Threads**   | How many threads of the processor to use. It is important only without a video card                                                                                                                                      |
 
-This field allows you to specify the exact path to the neural network model you want the FoxyFace app to use for Project Babble.
+The list of providers depends on your computer:
 
-Also, don't forget to [update the neural network](/FoxyFace/ui/babble/Update-Babble-Model.md).
+| Provider                  | Works on                                              |
+|---------------------------|-------------------------------------------------------|
+| `DmlExecutionProvider`    | A video card on Windows, NVIDIA, AMD or Intel         |
+| `CUDAExecutionProvider`   | A video card from NVIDIA on Linux                     |
+| `ROCMExecutionProvider`   | A video card from AMD on Linux                        |
+| `CoreMLExecutionProvider` | macOS                                                 |
+| `CPUExecutionProvider`    | The processor. It works everywhere, but it is slower  |
 
-### Thread Count / Try to use GPU acceleration / Allow Spinning
+### Full Reset
 
-These parameters affect the performance of the neural network.
+Returns the default settings of this window (5), the path to the model too.
 
-[Thread Count](https://onnxruntime.ai/docs/performance/tune-performance/threading.html#set-intra-op-thread-affinity) - Affects how many CPU threads can be used to divide the computation within the neural network. Almost no effect on performance if GPU is used.
+## Where are Mincutoff and Beta?
 
-Try to use GPU acceleration - It will be tried using [DirectML](https://learn.microsoft.com/en-us/windows/ai/directml/dml) for Windows or [CUDA](https://en.wikipedia.org/wiki/CUDA) for Linux. If the video card does not support these technologies, the calculations will be performed on the CPU.
-
-[Allow Spinning](https://onnxruntime.ai/docs/performance/tune-performance/threading.html#thread-spinning-behavior) - Enabling this feature should reduce the latency of face tracking, but at the cost of increased CPU resource consumption. But in practice, you probably won't notice any change, although it depends on many factors.
+In v1 this window had a filter against trembling. Now every part of the face has its own filter, not only the cheeks and the tongue: [Filter and Curve](/FoxyFace/ui/calibration/Filter-and-Curve.md).

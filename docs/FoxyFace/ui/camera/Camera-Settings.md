@@ -4,113 +4,90 @@ title: Camera Settings
 
 # Camera Settings
 
-## Introduction
+## How do I open the Camera Settings?
 
-### How do I open the Camera Settings?
+Press **Settings** under the word **Camera**.
 
-1. Start the FoxyFace program if it is not running.
-2. Click on the "Settings" button as shown in the
-   figure:<br />![OpenCameraSettings](/images/FoxyFace/camera/settings/OpenCameraSettings.png)<br /><br />
-3. You will see the Camera Settings window open.
+![The button Settings of the camera](/images/v2/main/OpenCameraSettings@2x.png)
 
 ### Open Camera Preview when you set up the camera
 
-This will help you see right away if you have misconfigured something.
+The preview shows the picture of the camera, so you see at once if something is wrong. Press **Preview** under the word **Camera**.
 
-1. Start the FoxyFace program if it is not running.
-2. Click on the "Preview" button as shown in the
-   figure:<br />![OpenCameraPreview](/images/FoxyFace/camera/settings/OpenCameraPreview.png)<br /><br />
-3. You will see the Camera Preview window open.
+![The button Preview of the camera](/images/v2/main/OpenCameraPreview@2x.png)
+
+![The window Camera Preview](/images/v2/camera/CameraPreview@2x.png)
+
+The title of the window shows the real size of the picture.
 
 ### What is FPS in the Camera category?
 
-This value indicates the number of frames (images) per second your camera captures. Some cameras lower the FPS when you
-increase the image resolution.
+How many pictures per second your camera gives. About 30 is good. Some cameras give fewer pictures if you increase the size of the picture or if the room is dark.
 
-More information can be found [here](https://en.wikipedia.org/wiki/Frame_rate).
+## Description of the options
 
-<br/>
+![The options of the camera](/images/v2/camera/CameraOptions@2x.png)
 
-## Camera settings and description of the options
-
-:::warning
-
-Don't forget to click the "Apply and Save" button after changing the settings!
-
-:::
+1. [Manual Camera Selection](#manual-camera-selection)
+2. [The list of cameras](#camera-selection)
+3. [Width and Height](#width-and-height)
+4. [Turn the picture](#vertical-flip-horizontal-flip-and-rotate-90-degree)
+5. **Camera Restart**: starts the camera again. Use it if the picture froze or you connected the camera again. It also reads the list of cameras again.
+6. **Apply and Save**: nothing changes until you press it.
 
 ### Camera Selection
 
-:::tip
+Open the list, choose the camera and press **Apply and Save**.
 
-Please do **NOT** check the box next to “Manual Camera Selection”; this option is intended for advanced users who need
-other input formats such as: MP4, AVI, MKV, MOV, FLV, WMV, WebM, RTSP, HTTP, HTTPS, HLS, RTMP, RTMPS, UDP, RTP, SRT and
-more.
+![The list of cameras](/images/v2/camera/CameraSelection@2x.png)
 
-:::
-
-To select a camera, click on the area highlighted in red in the
-picture:<br />![CameraSelection](/images/FoxyFace/camera/settings/CameraSelection.png)<br /><br />
-
-In the list that opens, find the camera you want. And don't forget to click the “Apply and Save” button.
-
-<br />
-
-### Width and Height
-
-:::tip
-
-How to properly configure this parameter can be found below.
-
-:::
-
-This is the output size of the image from the camera.
+The word in the brackets, for example `[DSHOW]`, is the way in which FoxyFace talks to the camera. The same camera can be in the list several times. If one of them does not work, try another one.
 
 ### Vertical Flip, Horizontal Flip and Rotate 90 Degree
 
-These options rotate and mirror your image. Needed when face tracking is mirrored or rotated.
-<br/>
+They turn the picture. Your face in the preview must not be upside down.
 
-## Improving the quality of facial tracking
+![What every check box does with the picture](/images/v2/camera/FlipAndRotate@2x.png)
 
-### Basic Recommendations
+If you close the left eye and the avatar closes the right one, turn on or off **Horizontal Flip**.
 
-1. Illuminate the face evenly and do not use face tracking when there is a lack of light.
+### Width and Height
 
-> 	It's not a strict rule, but you'll definitely see a difference in tracking.
+The size of the picture that FoxyFace asks from the camera. `640` x `480` is enough for most people.
 
-2. Try to find a place for the camera to always see your whole face.
+**Keep the proportions of your camera.** Otherwise the picture is squeezed, and the neural network finds your face badly or does not find it at all.
 
-> Ideally, the camera should be in the center of the cursor from VRChat, but this is difficult to implement in most
-> cases. But this **does not** mean that you need to block the visibility of the monitor with your camera! If the camera
-> can't be moved, don't move it (you probably won't lose face tracking quality).
+![The right picture and two squeezed ones](/images/v2/camera/Proportions@2x.png)
 
-3. If you are far away from the camera and your face takes up less than 256 pixels, think about increasing the values
-   for Width and Height.
+You do not know what your camera can do? [This website](https://webcamtests.com/resolution) shows it.
 
-<br/>
-
-### Setting Width and Height
+### Manual Camera Selection
 
 :::tip
 
-If you see a 640x480 value on a site or a preview, it means that Width is set to 640 and Height is set to 480.
+Leave it off. It is only for people who want to use a video file or a camera in the network.
 
 :::
 
-You need to find a balance between camera FPS, MediaPipe FPS, the size of the camera image, and the correctness of the
-MediaPipe mask overlay. This is quite a challenge, the author of the article prefers the correctness of the mask over
-performance.
+![A network camera](/images/v2/camera/ManualCamera@2x.png)
 
-If you don't know what resolution your camera is capable of, try to find out with the help
-of [this](https://webcamtests.com/resolution) site.
+1. Turn on **Manual Camera Selection**.
+2. Choose how to open the video. `FFMPEG` opens files and addresses in the network: MP4, AVI, MKV, MOV, FLV, WMV, WebM, RTSP, HTTP, HTTPS, HLS, RTMP, RTMPS, UDP, RTP, SRT and more.
+3. Write the path to the file, the address or the number of the camera.
 
-The width and height of the image have a very big impact on the quality of the tracking. And it is not possible to say
-that the higher the image resolution the better, there are cases that the mask is more accurate at a lower image
-resolution, but also vice versa. The reason for this is a non-ideal face finding neural network.<br/>
+## Improving the quality of facial tracking
 
-#### Incorrect image aspect ratio (Width and Height) is harmful
+![One good picture and three bad ones](/images/v2/camera/GoodAndBad@2x.png)
 
-If the MediaPipe Preview window shows "No Image" or you see that the mask is not properly applied to your face (Example
-image below), then you have not kept the aspect ratio of the image from the
-camera.<br />![IncorrectMask](/images/FoxyFace/camera/settings/IncorrectMask.png)<br /><br />
+1. **Light.** Put a lamp in front of you, not behind you. The light from the monitor is not enough.
+2. **The whole face.** The camera must see your face all the time, from the forehead to the chin.
+3. **Position.** The best place is in the middle above or below the monitor. If you cannot move the camera, leave it where it is, FoxyFace also works from the side.
+4. **Distance.** If you sit far away and your face is smaller than 256 pixels, increase [Width and Height](#width-and-height).
+
+Then open the preview of [MediaPipe](/FoxyFace/ui/mediapipe/MediaPipe-Settings.md). The green points must follow your eyes and your mouth exactly:
+
+![Green points lie on the face](/images/v2/mediapipe/MediaPipePreview@2x.png)
+
+### Is a larger picture better?
+
+Not always. Sometimes the points are more exact with a small picture. Try several sizes and look at the points and at FPS of MediaPipe. If you must choose, exact points are more important than a high FPS.

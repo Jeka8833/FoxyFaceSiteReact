@@ -51,14 +51,13 @@ can set the same physical camera for both FoxyFace and Selfie Expression without
    Camera.<br />![SelectOBSVRChat](/images/FoxyFace/vrcft/SelectOBSVRChat.png)<br /><br />
 9. Disable Eye Look/Lid Tracking: ![DisableEyes](/images/FoxyFace/vrcft/DisableEyes.png)<br /><br />
 10. Start FoxyFace
-   app.<br />![FoxyFaceMainScreen](/images/FoxyFace/install-update-uninstall/install/FoxyFaceMainScreen.png)<br /><br />
+   app.<br />![FoxyFaceMainScreen](/images/v2/main/MainWindow@2x.png)<br /><br />
 11. Open the camera settings in
-    FoxyFace.<br />![OpenCameraSettings](/images/FoxyFace/camera/settings/OpenCameraSettings.png)<br /><br />
-12. Hardest part. Select OBS Virtual Camera in FoxyFace.
+    FoxyFace.<br />![OpenCameraSettings](/images/v2/main/OpenCameraSettings@2x.png)<br /><br />
+12. Select "\[DSHOW\] OBS Virtual Camera" (1) and click the "Apply and Save" button (2).<br />![SelectOBS](/images/v2/camera/SelectOBS@2x.png)<br /><br />
 
-> To do this, check if the image from OBS matches
-> the [Camera Preview](/FoxyFace/ui/camera/Camera-Settings.md#open-camera-preview-when-you-set-up-the-camera) in
-> FoxyFace; if not, select "\[DSHOW\] OBS Virtual Camera" in the [Camera Selection](/FoxyFace/ui/camera/Camera-Settings.md#camera-selection) and click the "Apply and Save" button.
+> Open the [Camera Preview](/FoxyFace/ui/camera/Camera-Settings.md#open-camera-preview-when-you-set-up-the-camera) in
+> FoxyFace. The image must be the same as in OBS.
 
-13. Next, customize the parameters you want to track by disabling the unnecessary ones in the avatar, FoxyFace, or
-    Selfie Expression settings.
+13. Next, customize the parameters you want to track by disabling the unnecessary ones in the avatar, Selfie Expression
+    settings, or FoxyFace ([Check Avatar](/FoxyFace/ui/output/Check-Avatar.md)).

@@ -26,7 +26,7 @@ If you plan to use an AMD GPU (ROCm), you **must use Python 3.12**.
 
 :::tip
 
-Don't forget to create a separate folder for FoxyFace
+Create a separate folder for FoxyFace and always start it from this folder. FoxyFace keeps its settings (`configs`) and the log (`latest.log`) in the folder from which you start it.
 
 :::
 
@@ -89,13 +89,9 @@ venv/bin/foxyface
 <br/>
 
 
-:::info[Don't forget to install the special version of VRCFaceTracking]
+### 5. What is next?
 
-You can find complete instructions on how to do this on the **[“Installing VRCFaceTracking on Linux or macOS” (Click here)](/docs/FirstSetup/Install-VRCFaceTracking-Avalonia)** page.
-
-:::
-
-<br/>
+[Choose the camera and turn on OSC in VRChat](/FirstSetup/FirstSetup.md#step-2-choose-the-camera). You do not need VRCFaceTracking. If you want to use it anyway, see [this page](/Programs/VRCFaceTracking.md).
 
 ### An error occurred during installation
 
@@ -105,4 +101,4 @@ This is most likely to happen because your system does not have the necessary bu
 
 ### The program does not start
 
-The program should have created a file `latest.log` in the current working directory. This file will be needed when you want to report a bug on GitHub Issues or Discord #Jeka8833.
+FoxyFace creates the file `latest.log` in the folder from which you start it. [Send it to the developer](/Troubleshooting.md#report-a-problem), and we will find the reason.
