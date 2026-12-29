@@ -62,13 +62,13 @@ const sidebars: SidebarsConfig = {
                     items: [
                         {
                             type: 'doc',
-                            label: 'Install DeskyMode',
-                            id: 'FoxyFace/ui/vrcft/headrotation/Install-DeskyMode',
+                            label: 'Setup Selfie Expression',
+                            id: 'FoxyFace/ui/vrcft/headrotation/Setup-Selfie-Expression',
                         },
                         {
                             type: 'doc',
-                            label: 'Setup Selfie Expression',
-                            id: 'FoxyFace/ui/vrcft/headrotation/Setup-Selfie-Expression',
+                            label: 'Install DeskyMode',
+                            id: 'FoxyFace/ui/vrcft/headrotation/Install-DeskyMode',
                         },
                     ],
                 },
@@ -91,6 +91,11 @@ const sidebars: SidebarsConfig = {
                     type: 'doc',
                     label: 'ChilloutVR',
                     id: 'Programs/ChilloutVR',
+                },
+                {
+                    type: 'doc',
+                    label: 'Resonite',
+                    id: 'Programs/Resonite',
                 },
                 {
                     type: 'doc',

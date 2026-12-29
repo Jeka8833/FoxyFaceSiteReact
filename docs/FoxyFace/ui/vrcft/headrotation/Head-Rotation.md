@@ -4,15 +4,23 @@ title: Head Rotation
 
 # Head Rotation
 
-There are two methods of tracking head rotation. Here's a comparison table:
+There are two ways to turn the head of your avatar in VRChat. **You need only one of them.**
 
-| Method                                                              | Pros                                                      | Cons                                                                                                                                 |
-|---------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| [DeskyMode](https://github.com/kusomaigo/DeskyMode)                 |                                                           | 1. Requires the skill to embed modules into an avatar (There's a test avatar).<br />2. Does not allow control of the avatar's hands. |
-| [Selfie Expression](https://wiki.vrchat.com/wiki/Selfie_Expression) | 1. Works with all existing avatars<br />2. Tracking hands | 1. High CPU usage                                                                                                                    |
+## Selfie Expression (recommended)
 
-The author of the article strongly **recommends** using **Selfie Expression**, as it provides the maximum possible
-tracking of your body. Choose one of the instructions (You do not need to follow both instructions simultaneously):
+A function of VRChat itself. Choose it if you are not sure.
 
-- [Setup Selfie Expression](/FoxyFace/ui/vrcft/headrotation/Setup-Selfie-Expression.md)
-- [Install DeskyMode](/FoxyFace/ui/vrcft/headrotation/Install-DeskyMode.md)
+- Works with all avatars.
+- Tracks your hands too.
+- Uses a lot of CPU.
+
+**[Set up Selfie Expression](/FoxyFace/ui/vrcft/headrotation/Setup-Selfie-Expression.md)**
+
+## DeskyMode
+
+A module inside the avatar. Choose it if Selfie Expression does not suit you, for example if your CPU is too weak.
+
+- Works only with avatars that have this module. You add it yourself or take a ready-made test avatar.
+- Does not track your hands.
+
+**[Install DeskyMode](/FoxyFace/ui/vrcft/headrotation/Install-DeskyMode.md)**

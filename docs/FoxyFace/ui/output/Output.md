@@ -52,7 +52,7 @@ How many messages per second FoxyFace sends to all apps together. FoxyFace sends
 | **VRChat OSC protocol**   | [VRChat](/Programs/VRChat.md), [ChilloutVR](/Programs/ChilloutVR.md)                          |
 | **FoxyFace protocol**     | [VRCFaceTracking](/Programs/VRCFaceTracking.md) with the module FoxyFaceVRCFTInterface        |
 | **MeowFace protocol**     | VRCFaceTracking with the module MeowFace                                                      |
-| **Babble protocol**       | VRCFaceTracking with a module of Project Babble                                               |
+| **Babble protocol**       | [Resonite](/Programs/Resonite.md), VRCFaceTracking with a module of Project Babble            |
 | **iFacialMocap protocol** | [Warudo](/Programs/Warudo.md) and many other apps for VTubers                                 |
 | **LiveLink protocol**     | [Unreal Engine](/Programs/Unreal-Engine.md)                                                   |
 

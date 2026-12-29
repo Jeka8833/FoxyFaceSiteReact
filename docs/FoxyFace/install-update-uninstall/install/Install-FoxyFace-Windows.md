@@ -21,7 +21,7 @@ You do not need VRCFaceTracking, see [What's New in v2](/Whats-New.md#do-i-still
 
 :::warning[You had FoxyFace v1?]
 
-Do not lose your settings, see [Update FoxyFace](/FoxyFace/install-update-uninstall/Update-FoxyFace.md#from-v1-to-v2).
+v2 does not support the settings of v1. Even if you move the old `config.json` to the right place, the result is not guaranteed. See [Update FoxyFace](/FoxyFace/install-update-uninstall/Update-FoxyFace.md#from-v1-to-v2).
 
 :::
 

@@ -39,7 +39,8 @@ Go through these steps from the top. Look at the main window:
 
 ## My settings are gone after the update
 
-v2 keeps them in another folder, see [Update FoxyFace](/FoxyFace/install-update-uninstall/Update-FoxyFace.md).
+- **From v1 to v2:** v2 does not support the settings of v1, set up FoxyFace again. Even if you move the old `config.json` to the right place, the result is not guaranteed. See [Update FoxyFace](/FoxyFace/install-update-uninstall/Update-FoxyFace.md#from-v1-to-v2).
+- **From v2 to a newer version:** the settings are in the folder `configs`, keep it when you update. See [Update FoxyFace](/FoxyFace/install-update-uninstall/Update-FoxyFace.md#from-v2-to-a-newer-version).
 
 ## FoxyFace does not start
 

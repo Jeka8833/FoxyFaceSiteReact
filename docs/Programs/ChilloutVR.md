@@ -20,4 +20,4 @@ Both games want the network port 9000, and the second one starts without OSC. St
 --osc-listener-port=9010
 ```
 
-FoxyFace learns the new port from the game. Nobody has tried two games at once yet.
+FoxyFace learns the new port from the game. We have tried both games at once, and everything works.

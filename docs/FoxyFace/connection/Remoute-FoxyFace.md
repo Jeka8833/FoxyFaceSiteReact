@@ -4,7 +4,13 @@ title: Remote FoxyFace
 
 # Remote FoxyFace
 
-The camera is on one computer, and VRChat works on another one. VRChat tells about its avatar only to apps on its own computer, so here you **do need VRCFaceTracking**.
+The camera is on one computer, and VRChat works on another one. For now FoxyFace cannot connect directly to VRChat on another computer, so here you **do need VRCFaceTracking**.
+
+:::info[This is a temporary solution]
+
+FoxyFace connects to VRChat with the library [vrchat_osc](https://github.com/minetake01/vrchat_osc). The code that we need is already in its main branch, but it is not released yet. After the release FoxyFace will get an update, and you will not need VRCFaceTracking here.
+
+:::
 
 ![FoxyFace on the computer with the camera sends the face to VRCFaceTracking on the computer with VRChat](/images/v2/diagrams/AnotherComputer.svg)
 

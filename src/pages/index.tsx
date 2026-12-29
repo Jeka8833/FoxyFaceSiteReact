@@ -248,27 +248,9 @@ export default function Home(): ReactNode {
                         <Col>
                             <Card className="h-100 border shadow-lg">
                                 <Card.Body>
-                                    <Card.Title as="h3">Auto Calibration</Card.Title>
-                                    <Card.Subtitle className="mb-2 text-body-secondary">
-                                        <Badge bg="primary" className="m-1">Step 2</Badge>
-                                    </Card.Subtitle>
-                                    <hr/>
-                                    <Card.Text>Every face is different. Show FoxyFace your calm face and your strongest
-                                        movements, and the avatar repeats them much better.</Card.Text>
-                                </Card.Body>
-                                <Card.Footer>
-                                    <Button as="a"
-                                            href="/docs/FoxyFace/ui/calibration/Auto-Calibration"
-                                            target="_blank">See guide</Button>
-                                </Card.Footer>
-                            </Card>
-                        </Col>
-                        <Col>
-                            <Card className="h-100 border shadow-lg">
-                                <Card.Body>
                                     <Card.Title as="h3">Setup Head & Hand Tracking</Card.Title>
                                     <Card.Subtitle className="mb-2 text-body-secondary">
-                                        <Badge bg="primary" className="m-1">Step 3</Badge>
+                                        <Badge bg="primary" className="m-1">Step 2</Badge>
                                     </Card.Subtitle>
                                     <hr/>
                                     <Card.Text>Set up Selfie Expression to track head rotation, torso, and hand. There
@@ -285,12 +267,30 @@ export default function Home(): ReactNode {
                         <Col>
                             <Card className="h-100 border shadow-lg">
                                 <Card.Body>
+                                    <Card.Title as="h3">Auto Calibration</Card.Title>
+                                    <Card.Subtitle className="mb-2 text-body-secondary">
+                                        <Badge bg="primary" className="m-1">Step 3</Badge>
+                                    </Card.Subtitle>
+                                    <hr/>
+                                    <Card.Text>Every face is different. Show FoxyFace your calm face and your strongest
+                                        movements, and the avatar repeats them much better.</Card.Text>
+                                </Card.Body>
+                                <Card.Footer>
+                                    <Button as="a"
+                                            href="/docs/FoxyFace/ui/calibration/Auto-Calibration"
+                                            target="_blank">See guide</Button>
+                                </Card.Footer>
+                            </Card>
+                        </Col>
+                        <Col>
+                            <Card className="h-100 border shadow-lg">
+                                <Card.Body>
                                     <Card.Title as="h3">Connect Other Apps</Card.Title>
                                     <Card.Subtitle className="mb-2 text-body-secondary">
                                         <Badge bg="primary" className="m-1">Optional</Badge>
                                     </Card.Subtitle>
                                     <hr/>
-                                    <Card.Text>FoxyFace can also send your face to ChilloutVR, Warudo, Unreal Engine and
+                                    <Card.Text>FoxyFace can also send your face to ChilloutVR, Resonite, Warudo, Unreal Engine and
                                         VRCFaceTracking, to several apps at once.</Card.Text>
                                 </Card.Body>
                                 <Card.Footer>

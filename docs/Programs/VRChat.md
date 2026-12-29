@@ -40,6 +40,6 @@ FoxyFace sees VRChat, but this avatar has nothing that it could move. Take [anot
 ## Good to know
 
 - **Close other apps that send a face**, for example VRCFaceTracking. With two of them [the face shakes](/FoxyFace/ui/output/Who-Moves-Your-Avatar.md).
-- **FoxyFace and VRChat must work on the same computer.** For two computers see [Remote FoxyFace](/FoxyFace/connection/Remoute-FoxyFace.md).
+- **FoxyFace and VRChat must work on the same computer.** This is temporary. For two computers see [Remote FoxyFace](/FoxyFace/connection/Remoute-FoxyFace.md).
 - **Every avatar has its own settings.** What you turn off in [Check Avatar](/FoxyFace/ui/output/Check-Avatar.md) is off only for this avatar.
 - Do you want to turn the head too? See [Head Rotation](/FoxyFace/ui/vrcft/headrotation/Head-Rotation.md).

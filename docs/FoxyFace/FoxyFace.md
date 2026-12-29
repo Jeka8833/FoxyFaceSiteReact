@@ -31,8 +31,8 @@ And the menu at the top: [Tools and Help](/FoxyFace/ui/main/Main-Window.md), [St
 
 ## How it works
 
-![The camera, three neural networks, processing, and the output to five apps](/images/v2/diagrams/HowItWorks.svg)
+![The camera, three neural networks, processing, and the output to apps](/images/v2/diagrams/HowItWorks.svg)
 
-Three neural networks look at the picture of your camera, and each of them knows its own part of the face:
+Three neural networks look at the picture of your camera, and each of them knows its own part of the face. Two of them watch the tongue: MediaPipe Tongue sees whether it is out, and Babble sees where it moves:
 
 ![Which neural network sees which part of the face](/images/v2/diagrams/Trackers.svg)
