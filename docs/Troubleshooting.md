@@ -12,7 +12,7 @@ Go through these steps from the top. Look at the main window:
 
 1. **Camera has FPS 0.0.** FoxyFace does not get a picture. Close other apps that use the camera, then [choose the camera again](/FoxyFace/ui/camera/Camera-Settings.md#camera-selection).
 2. **MediaPipe has FPS 0.0.** The camera works, but FoxyFace does not find your face. Open the preview and look at [the light and the picture](/FoxyFace/ui/camera/Camera-Settings.md#improving-the-quality-of-facial-tracking).
-3. **Output has the status Searching.** FoxyFace does not find the app. In VRChat [turn on OSC](/Programs/VRChat.md), other apps are [here](/Programs/Programs.md).
+3. **Output has the status Searching.** FoxyFace does not find the app. In VRChat [turn on OSC](/Programs/VRChat.md), for other apps see [Connect an App](/Programs/Programs.md).
 4. **Output has the status Sending.** FoxyFace works, so look at the avatar. Open [Check Avatar](/FoxyFace/ui/output/Check-Avatar.md) and press **Start**: it moves the face without the camera.
    - It moves now? Then the [calibration](/FoxyFace/ui/calibration/FoxyFace-Calibration.md) is the problem.
    - It does not move? Then face tracking of the avatar is off in its own menu.
@@ -22,7 +22,7 @@ Go through these steps from the top. Look at the main window:
 | What you see                                    | What to do                                                                                                                                       |
 |-------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | The face shakes or jumps between two faces      | Two apps move the avatar, see [Who moves your avatar?](/FoxyFace/ui/output/Who-Moves-Your-Avatar.md)                                             |
-| The face trembles a little all the time         | [Global Smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#global-smoothing) must be Light. If it is, try Strong                            |
+| The face trembles a little all the time         | Set [Smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#smoothing) of MediaPipe to Strong. For the cheeks and the tongue, change it in [Babble](/FoxyFace/ui/babble/Babble-Settings.md#smoothing) and [MediaPipe Tongue](/FoxyFace/ui/tongue/MediaPipe-Tongue-Settings.md#smoothing) |
 | The mouth never closes, the eyes are half open  | [Calibrate the neutral pose](/FoxyFace/ui/calibration/Auto-Calibration.md#calibrate-neutral-pose)                                                |
 | The movements are too weak                      | [Calibrate the max pose](/FoxyFace/ui/calibration/Auto-Calibration.md#calibrate-max-pose)                                                        |
 | The wrong eye closes                            | Turn on or off [Horizontal Flip](/FoxyFace/ui/camera/Camera-Settings.md#vertical-flip-horizontal-flip-and-rotate-90-degree)                      |
@@ -30,7 +30,7 @@ Go through these steps from the top. Look at the main window:
 | The tongue comes out by itself                  | Increase [Neutral](/FoxyFace/ui/calibration/Manual-Calibration.md#one-parameter) of `TongueOut`                                                  |
 | One movement looks ugly                         | Turn it off in [Check Avatar](/FoxyFace/ui/output/Check-Avatar.md)                                                                               |
 | The head does not turn                          | See [Head Rotation](/FoxyFace/ui/vrcft/headrotation/Head-Rotation.md)                                                                            |
-| The avatar is late                              | Set [Global Smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#global-smoothing) to Off, look at Latency in the main window                 |
+| The avatar is late                              | Set [Smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#smoothing) of the neural networks to Off, look at Latency in the main window        |
 
 ## The computer is slow
 

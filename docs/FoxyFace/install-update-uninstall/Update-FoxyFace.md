@@ -36,7 +36,7 @@ You can, at your own risk: close FoxyFace and put the old `config.json` into the
 After the update:
 
 - **Close VRCFaceTracking**, for VRChat you do not need it anymore. You can also [delete the module](/FoxyFaceVRCFTInterface/install-update-uninstall/uninstall/Uninstall-Module.md).
-- If you had changed Mincutoff and Beta of Babble, use [Filter and Curve](/FoxyFace/ui/calibration/Filter-and-Curve.md) instead.
+- If you had changed Mincutoff and Beta of Babble, [here is their new place](/FoxyFace/ui/babble/Babble-Settings.md#where-are-mincutoff-and-beta).
 - Read [what else is new](/Whats-New.md#i-used-v1-where-is-everything-now).
 
 ## From v2 to a newer version

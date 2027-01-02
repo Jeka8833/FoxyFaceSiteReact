@@ -18,8 +18,13 @@ Press **Settings** under the word **Processing**.
 
 1. Three tabs: **Head Upper** has the eyes and the brows, **Head Bottom** the mouth, the jaw, the cheeks, the nose and the tongue, **Head Global** the position and the rotation of the head.
 2. **Full Reset**: returns the default values of the whole window, also the result of Auto Calibration and all filters and curves.
-3. **[Global Smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#global-smoothing)**: removes trembling of the whole face. The default is Light.
-4. **Apply and Save**: press it when you have changed something.
+3. **Apply and Save**: press it when you have changed something.
+
+:::tip
+
+Does the whole face tremble? You do not need this window, change the [Smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#smoothing) in the settings of the neural networks.
+
+:::
 
 ## One parameter
 

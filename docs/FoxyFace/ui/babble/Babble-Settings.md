@@ -32,7 +32,7 @@ The preview shows what the neural network sees, only the lower part of the face 
 
 :::warning
 
-Do not forget to press **Apply and Save** (6).
+Do not forget to press **Apply and Save** (7).
 
 :::
 
@@ -52,7 +52,7 @@ The preview of Babble shows "No image", but the preview of MediaPipe works? Then
 
 ### Custom Babble Model Path
 
-The file with the neural network (3). See [Update Babble Model](/FoxyFace/ui/babble/Update-Babble-Model.md). The button **Reset Model Path** returns the old model that comes with FoxyFace.
+The file with the neural network (3). While you use the old model, there is a red text with the link **How to update** under the field. It opens the page [Update Babble Model](/FoxyFace/ui/babble/Update-Babble-Model.md). The button **Reset Model Path** returns the old model that comes with FoxyFace.
 
 ### Neural Network Settings
 
@@ -75,10 +75,16 @@ The list of providers depends on your computer:
 | `CoreMLExecutionProvider` | macOS                                                 |
 | `CPUExecutionProvider`    | The processor. It works everywhere, but it is slower  |
 
+### Smoothing
+
+Removes trembling of the cheeks and the tongue (5). The default is **Strong**. If small movements get lost, try **Light**. If the cheeks or the tongue still tremble, choose **Custom** and increase **Threshold**. [More about smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#smoothing).
+
 ### Full Reset
 
-Returns the default settings of this window (5), the path to the model too.
+Returns the default settings of this window (6), the path to the model too.
 
 ## Where are Mincutoff and Beta?
 
-In v1 this window had a filter against trembling. Now every part of the face has its own filter, not only the cheeks and the tongue: [Filter and Curve](/FoxyFace/ui/calibration/Filter-and-Curve.md).
+Now they are in [**Smoothing**](#smoothing): choose the level **Custom** and the filter **One Euro**, and the fields **Minimum cutoff** and **Beta** appear. It is the same filter as in v1, so you can try your old numbers. But now it works after the calibration, so the result can be a little different.
+
+You can also give every part of the face its own filter: [Filter and Curve](/FoxyFace/ui/calibration/Filter-and-Curve.md).

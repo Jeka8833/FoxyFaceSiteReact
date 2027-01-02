@@ -16,7 +16,7 @@ You need this page if VRChat works on [another computer](/FoxyFace/connection/Re
 
 1. Install VRCFaceTracking:
    - **Windows:** [Steam](https://store.steampowered.com/app/3329480/VRCFaceTracking/)
-   - **Linux and macOS:** [see this page](/FirstSetup/Install-VRCFaceTracking-Avalonia.md)
+   - **Linux and macOS:** [Install VRCFaceTracking Avalonia](/FirstSetup/Install-VRCFaceTracking-Avalonia.md)
 2. [Install the module FoxyFaceVRCFTInterface](/FoxyFaceVRCFTInterface/install-update-uninstall/install/Install-Module-from-Module-Registry.md).
 3. Start FoxyFace, then VRCFaceTracking.
 4. If VRChat works on the same computer, FoxyFace asks [who moves your avatar](/FoxyFace/ui/output/Who-Moves-Your-Avatar.md). Choose **Only the VRCFaceTracking app moves the avatar**.

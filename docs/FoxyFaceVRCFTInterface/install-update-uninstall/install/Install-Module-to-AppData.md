@@ -2,9 +2,18 @@
 title: Install Module to AppData
 ---
 
+import GitHubDownload from '@site/src/components/GitHubDownload';
+
 # Install Module to AppData
 
-1. Download "FoxyFaceVRCFTInterface.zip" archive from [here](https://github.com/Jeka8833/FoxyFace/releases/latest)<br />![GitHubDownload](/images/FoxyFaceVRCFTInterface/install-update-uninstall/install/GitHubDownload.png)<br /><br />
+1. Open the page of FoxyFace on GitHub:
+
+   <GitHubDownload file="FoxyFaceVRCFTInterface.zip"/>
+
+   On GitHub press **FoxyFaceVRCFTInterface.zip** in the list **Assets**, and the download starts:
+
+   ![GitHubDownload](/images/FoxyFaceVRCFTInterface/install-update-uninstall/install/GitHubDownload.png)
+
 2. [Open VRCFT Data folder](/FoxyFaceVRCFTInterface/general/datafolder/Open-VRCFT-Data-folder.md)
 3. Go to the `CustomLibs` folder or [create a folder](https://www.wikihow.com/Create-a-Folder-on-a-PC) if it does not exist.
 4. Create a folder named `7608ec5e-3900-4f08-9c94-2568255b9dce`.![CreateFolder](/images/FoxyFaceVRCFTInterface/install-update-uninstall/install/appdata/CreateFolder.png)<br /><br />

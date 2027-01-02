@@ -2,9 +2,18 @@
 title: Install .zip archive
 ---
 
+import GitHubDownload from '@site/src/components/GitHubDownload';
+
 # Install .zip archive
 
-1. Download "FoxyFaceVRCFTInterface.zip" archive from [here](https://github.com/Jeka8833/FoxyFace/releases/latest)<br />![GitHubDownload](/images/FoxyFaceVRCFTInterface/install-update-uninstall/install/GitHubDownload.png)<br /><br />
+1. Open the page of FoxyFace on GitHub:
+
+   <GitHubDownload file="FoxyFaceVRCFTInterface.zip"/>
+
+   On GitHub press **FoxyFaceVRCFTInterface.zip** in the list **Assets**, and the download starts:
+
+   ![GitHubDownload](/images/FoxyFaceVRCFTInterface/install-update-uninstall/install/GitHubDownload.png)
+
 2. Start the VRCFT program.
 3. Click the "Module Registry" tab.<br />![OpenModuleRegistry](/images/FoxyFaceVRCFTInterface/install-update-uninstall/install/OpenModuleRegistry.png)<br /><br />
 4. Click on the "+" button. <br />![ImportModuleButton](/images/FoxyFaceVRCFTInterface/install-update-uninstall/install/zip/ImportModuleButton.png)<br /><br />

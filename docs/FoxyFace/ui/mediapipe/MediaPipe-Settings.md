@@ -48,9 +48,13 @@ How sure MediaPipe must be that it sees a face (2). Decrease the numbers only if
 
 :::warning
 
-These numbers work only after you press **Apply and Save** (3) and **start FoxyFace again**.
+These numbers work only after you press **Apply and Save** (4) and **start FoxyFace again**.
 
 :::
+
+### Smoothing
+
+Removes trembling of everything that MediaPipe sees: the eyes, the brows, the mouth, the jaw and the head (3). The default is **Light**. Try **Strong** if the face still trembles. It works right after **Apply and Save** (4), you do not need to start FoxyFace again. [More about smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#smoothing).
 
 ### Try using GPU acceleration
 

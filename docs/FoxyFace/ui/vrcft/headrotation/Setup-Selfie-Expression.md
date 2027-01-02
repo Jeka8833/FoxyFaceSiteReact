@@ -46,7 +46,7 @@ Windows 10 does not have this setting. The free app OBS takes the picture of you
 
 1. Close FoxyFace and VRChat.
 2. Install [OBS](https://obsproject.com/), here is [a video](https://www.youtube.com/watch?v=QGxdTGhhJyI). You need only the installation from it.
-3. Add your camera to the scene in OBS, here is [a video](https://www.youtube.com/watch?v=fj-ZWr37wFU). Is your camera a phone? See [this page](/FoxyFace/connection/Connect-DroidCam.md).
+3. Add your camera to the scene in OBS, here is [a video](https://www.youtube.com/watch?v=fj-ZWr37wFU). Is your camera a phone? See [Connect DroidCam](/FoxyFace/connection/Connect-DroidCam.md).
 4. Press **Start Virtual Camera** in OBS, here is [the guide of OBS](https://obsproject.com/kb/virtual-camera-guide).
 
 Do not close OBS while you play. Start the virtual camera again every time before you start VRChat and FoxyFace.

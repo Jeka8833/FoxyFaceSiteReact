@@ -1,0 +1,29 @@
+/* A quiet button: the size of the text, the colors of the page, blue text like every link. */
+.button {
+    --ifm-button-color: var(--ifm-link-color);
+    --ifm-button-background-color: var(--ifm-color-emphasis-100);
+    --ifm-button-border-color: var(--ifm-color-emphasis-300);
+    --ifm-button-font-weight: var(--ifm-font-weight-semibold);
+    --ifm-button-padding-horizontal: 0.85rem;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55em;
+    max-width: 100%;
+    font-size: 0.95rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+.button:hover {
+    --ifm-button-background-color: var(--ifm-color-emphasis-200);
+    --ifm-button-border-color: var(--ifm-link-color);
+}
+
+.icon {
+    flex: none;
+    width: 1.2em;
+    height: 1.2em;
+    color: var(--ifm-font-color-base);
+}

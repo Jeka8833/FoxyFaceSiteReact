@@ -46,9 +46,13 @@ How much space is left around the face, in pixels of the camera (2). The tongue 
 
 They change only the speed (3). They are the same as [the settings of Babble](/FoxyFace/ui/babble/Babble-Settings.md#neural-network-settings).
 
+### Smoothing
+
+Removes trembling of `TongueOut` (4), the default is **Light**. If this neural network is off, `TongueOut` comes from Babble and has [the smoothing of Babble](/FoxyFace/ui/babble/Babble-Settings.md#smoothing). [More about smoothing](/FoxyFace/ui/calibration/Filter-and-Curve.md#smoothing).
+
 ### Full Reset / Apply and Save
 
-**Full Reset** (4) returns the default settings of this window. **Apply and Save** (5) applies your changes, nothing changes until you press it.
+**Full Reset** (5) returns the default settings of this window. **Apply and Save** (6) applies your changes, nothing changes until you press it.
 
 ## Error messages
 

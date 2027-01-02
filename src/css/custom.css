@@ -1,0 +1,12 @@
+/* Without the line many people do not see that a word of another color is a link. */
+.theme-doc-markdown {
+    --ifm-link-decoration: underline;
+}
+
+.theme-doc-markdown a {
+    text-underline-offset: 0.2em;
+}
+
+.theme-doc-markdown :is(.button, .hash-link, .card) {
+    --ifm-link-decoration: none;
+}

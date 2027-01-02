@@ -91,7 +91,7 @@ venv/bin/foxyface
 
 ### 5. What is next?
 
-[Choose the camera and turn on OSC in VRChat](/FirstSetup/FirstSetup.md#step-2-choose-the-camera). You do not need VRCFaceTracking. If you want to use it anyway, see [this page](/Programs/VRCFaceTracking.md).
+[Choose the camera and turn on OSC in VRChat](/FirstSetup/FirstSetup.md#step-2-choose-the-camera). You do not need VRCFaceTracking. If you want to use it anyway, see [how to connect VRCFaceTracking](/Programs/VRCFaceTracking.md).
 
 ### An error occurred during installation
 
